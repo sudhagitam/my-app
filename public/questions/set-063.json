@@ -1,0 +1,176 @@
+{
+  "setId": 63,
+  "title": "Set 063",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 2 John?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "Genesis 1:1"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 2 John contains 1 chapters.",
+      "reference": "2 John 1:6",
+      "difficulty": "Easy",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-01",
+      "correctAnswer": "1"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 2 John?",
+      "options": [
+        "Moses",
+        "John",
+        "Peter",
+        "Solomon"
+      ],
+      "correctIndex": 1,
+      "explanation": "John is a principal figure or subject associated with 2 John.",
+      "reference": "2 John 1:6",
+      "difficulty": "Easy",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-02",
+      "correctAnswer": "John"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 2 John?",
+      "options": [
+        "A famine began in Egypt",
+        "A census was taken in Rome",
+        "The city of Corinth was founded",
+        "John urged a church to walk in truth and love"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of 2 John is john urged a church to walk in truth and love.",
+      "reference": "2 John 1:6",
+      "difficulty": "Easy",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-03",
+      "correctAnswer": "John urged a church to walk in truth and love"
+    },
+    {
+      "prompt": "Which place is especially associated with 2 John?",
+      "options": [
+        "Babylon",
+        "Unknown",
+        "Jerusalem",
+        "Corinth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unknown is a significant setting or destination associated with 2 John.",
+      "reference": "2 John 1:6",
+      "difficulty": "Medium",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-04",
+      "correctAnswer": "Unknown"
+    },
+    {
+      "prompt": "To which testament does 2 John belong?",
+      "options": [
+        "Apocrypha",
+        "New Testament",
+        "Neither testament",
+        "Old Testament"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 John is in the New Testament.",
+      "reference": "2 John 1:6",
+      "difficulty": "Medium",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 2 John?",
+      "options": [
+        "Gospel",
+        "Pauline Epistle",
+        "Pentateuch",
+        "General Epistle"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 John is classified as general epistle literature within Scripture.",
+      "reference": "2 John 1:6",
+      "difficulty": "Medium",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-06",
+      "correctAnswer": "General Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 2 John?",
+      "options": [
+        "Romans 8:28",
+        "Psalm 23:1",
+        "2 John 1:6",
+        "John 11:35"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 John 1:6 is a KJV verse from 2 John.",
+      "reference": "2 John 1:6",
+      "difficulty": "Medium",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-07",
+      "correctAnswer": "2 John 1:6"
+    },
+    {
+      "prompt": "Which theme is especially connected with 2 John?",
+      "options": [
+        "Ancient trade routes",
+        "Truth and Love",
+        "Roman military life",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of 2 John includes truth and love.",
+      "reference": "2 John 1:6",
+      "difficulty": "Hard",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-08",
+      "correctAnswer": "Truth and Love"
+    },
+    {
+      "prompt": "Which statement about 2 John is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 1 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of 2 John contains 1 chapters.",
+      "reference": "2 John 1:6",
+      "difficulty": "Hard",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-09",
+      "correctAnswer": "It has 1 chapters"
+    },
+    {
+      "prompt": "Which book is 2 John?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "A modern commentary",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 John is the canonical book identified by this study set.",
+      "reference": "2 John 1:6",
+      "difficulty": "Hard",
+      "category": "Truth and Love",
+      "testament": "New Testament",
+      "id": "BQ-063-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "setId": 76,
+  "title": "Set 076",
+  "questions": [
+    {
+      "id": "BQ-076-01",
+      "prompt": "Who prayed in the lion's den?",
+      "options": [
+        "Daniel",
+        "David",
+        "Elijah",
+        "Moses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daniel prayed to God three times daily with his windows toward Jerusalem.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Easy",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Daniel"
+    },
+    {
+      "id": "BQ-076-02",
+      "prompt": "Who prayed all night before choosing apostles?",
+      "options": [
+        "Peter",
+        "Paul",
+        "Barnabas",
+        "Jesus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus continued all night in prayer before choosing the twelve.",
+      "reference": "Luke 6:12",
+      "difficulty": "Easy",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Jesus"
+    },
+    {
+      "id": "BQ-076-03",
+      "prompt": "Who prayed after the church council in Acts 4?",
+      "options": [
+        "Soldiers",
+        "Believers",
+        "Priests",
+        "Pharisees"
+      ],
+      "correctIndex": 1,
+      "explanation": "The believers lifted their voice to God in prayer.",
+      "reference": "Acts 4:24",
+      "difficulty": "Easy",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Believers"
+    },
+    {
+      "id": "BQ-076-04",
+      "prompt": "Who prayed that a child was raised from the dead?",
+      "options": [
+        "Stephen",
+        "Paul",
+        "Peter",
+        "James"
+      ],
+      "correctIndex": 2,
+      "explanation": "Peter knelt down and prayed, then called Dorcas to arise.",
+      "reference": "Acts 9:40",
+      "difficulty": "Medium",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Peter"
+    },
+    {
+      "id": "BQ-076-05",
+      "prompt": "What should believers do without ceasing?",
+      "options": [
+        "Fast only",
+        "Fight",
+        "Travel",
+        "Pray"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paul instructed believers to pray without ceasing.",
+      "reference": "1 Thessalonians 5:17",
+      "difficulty": "Medium",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Pray"
+    },
+    {
+      "id": "BQ-076-06",
+      "prompt": "Who prayed as he looked toward heaven?",
+      "options": [
+        "Stephen only",
+        "Stephen",
+        "Saul",
+        "Cornelius"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stephen looked up and saw God's glory.",
+      "reference": "Acts 7:55",
+      "difficulty": "Medium",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Stephen"
+    },
+    {
+      "id": "BQ-076-07",
+      "prompt": "What did Jesus teach in the Lord's Prayer?",
+      "options": [
+        "Ask for military victory",
+        "Ask for daily bread",
+        "Ask for fame",
+        "Ask for a palace"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Lord's Prayer includes the request for daily bread.",
+      "reference": "Matthew 6:11",
+      "difficulty": "Medium",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Ask for daily bread"
+    },
+    {
+      "id": "BQ-076-08",
+      "prompt": "Who prayed for Peter's release?",
+      "options": [
+        "Jewish rulers",
+        "Roman guards",
+        "Herod's soldiers",
+        "The early church"
+      ],
+      "correctIndex": 3,
+      "explanation": "The church made continual prayer for Peter.",
+      "reference": "Acts 12:5",
+      "difficulty": "Hard",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "The early church"
+    },
+    {
+      "id": "BQ-076-09",
+      "prompt": "What should believers bring to God?",
+      "options": [
+        "Every request",
+        "Only public needs",
+        "Only wealth",
+        "Only royal commands"
+      ],
+      "correctIndex": 0,
+      "explanation": "Believers are to make requests known to God with thanksgiving.",
+      "reference": "Philippians 4:6",
+      "difficulty": "Hard",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Every request"
+    },
+    {
+      "id": "BQ-076-10",
+      "prompt": "Who prayed in a prison and sang praises?",
+      "options": [
+        "Peter and John",
+        "Barnabas and Mark",
+        "Paul and Silas",
+        "James and Jude"
+      ],
+      "correctIndex": 2,
+      "explanation": "Paul and Silas prayed and sang praises in prison.",
+      "reference": "Acts 16:25",
+      "difficulty": "Hard",
+      "category": "Prayer and Praise",
+      "testament": "Both",
+      "correctAnswer": "Paul and Silas"
+    }
+  ]
+}

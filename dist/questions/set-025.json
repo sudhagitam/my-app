@@ -1,0 +1,176 @@
+{
+  "setId": 25,
+  "title": "Set 025",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Lamentations?",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Lamentations contains 5 chapters.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Easy",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-01",
+      "correctAnswer": "5"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Lamentations?",
+      "options": [
+        "Peter",
+        "Paul",
+        "Moses",
+        "Jeremiah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jeremiah is a principal figure or subject associated with Lamentations.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Easy",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-02",
+      "correctAnswer": "Jeremiah"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Lamentations?",
+      "options": [
+        "Noah built an ark",
+        "The wall of Jericho fell",
+        "Poems mourned Jerusalem's destruction",
+        "A famine began in Egypt"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of Lamentations is poems mourned jerusalem's destruction.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Easy",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-03",
+      "correctAnswer": "Poems mourned Jerusalem's destruction"
+    },
+    {
+      "prompt": "Which place is especially associated with Lamentations?",
+      "options": [
+        "Babylon",
+        "Patmos",
+        "Rome",
+        "Jerusalem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jerusalem is a significant setting or destination associated with Lamentations.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Medium",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-04",
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "prompt": "To which testament does Lamentations belong?",
+      "options": [
+        "Neither testament",
+        "Apocrypha",
+        "Old Testament",
+        "New Testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lamentations is in the Old Testament.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Medium",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Lamentations?",
+      "options": [
+        "Gospel",
+        "Apocalyptic",
+        "Major Prophet",
+        "Wisdom"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lamentations is classified as major prophet literature within Scripture.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Medium",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-06",
+      "correctAnswer": "Major Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Lamentations?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "Romans 8:28",
+        "Lamentations 3:22"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lamentations 3:22 is a KJV verse from Lamentations.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Medium",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-07",
+      "correctAnswer": "Lamentations 3:22"
+    },
+    {
+      "prompt": "Which theme is especially connected with Lamentations?",
+      "options": [
+        "Ancient trade routes",
+        "Lament and Restoration",
+        "Foreign conquest only",
+        "Roman military life"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of Lamentations includes lament and restoration.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Hard",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-08",
+      "correctAnswer": "Lament and Restoration"
+    },
+    {
+      "prompt": "Which statement about Lamentations is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has 5 chapters",
+        "It has no chapters"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Lamentations contains 5 chapters.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Hard",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-09",
+      "correctAnswer": "It has 5 chapters"
+    },
+    {
+      "prompt": "Which book is Lamentations?",
+      "options": [
+        "A modern commentary",
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A lost gospel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lamentations is the canonical book identified by this study set.",
+      "reference": "Lamentations 3:22",
+      "difficulty": "Hard",
+      "category": "Lament and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-025-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

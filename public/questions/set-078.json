@@ -1,0 +1,176 @@
+{
+  "setId": 78,
+  "title": "Set 078",
+  "questions": [
+    {
+      "id": "BQ-078-01",
+      "prompt": "How many apostles did Jesus choose?",
+      "options": [
+        "The Twelve",
+        "Ten",
+        "Seven",
+        "Forty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus named twelve apostles.",
+      "reference": "Luke 6:13",
+      "difficulty": "Easy",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "The Twelve"
+    },
+    {
+      "id": "BQ-078-02",
+      "prompt": "Who denied Jesus three times?",
+      "options": [
+        "John",
+        "Thomas",
+        "Matthew",
+        "Peter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Peter denied Jesus before the rooster crowed.",
+      "reference": "Luke 22:61",
+      "difficulty": "Easy",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Peter"
+    },
+    {
+      "id": "BQ-078-03",
+      "prompt": "Who doubted Jesus' resurrection until he saw Him?",
+      "options": [
+        "Thomas",
+        "Bartholomew",
+        "Philip",
+        "Andrew"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thomas required evidence before believing.",
+      "reference": "John 20:25",
+      "difficulty": "Easy",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Thomas"
+    },
+    {
+      "id": "BQ-078-04",
+      "prompt": "Who betrayed Jesus?",
+      "options": [
+        "Lazarus",
+        "Judas Iscariot",
+        "Joseph of Arimathea",
+        "Nicodemus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Judas agreed to betray Jesus.",
+      "reference": "Matthew 26:14",
+      "difficulty": "Medium",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Judas Iscariot"
+    },
+    {
+      "id": "BQ-078-05",
+      "prompt": "Who was a tax collector called by Jesus?",
+      "options": [
+        "Matthew",
+        "Peter",
+        "Thaddeus",
+        "Simon the Zealot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matthew followed Jesus from the tax office.",
+      "reference": "Matthew 9:9",
+      "difficulty": "Medium",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Matthew"
+    },
+    {
+      "id": "BQ-078-06",
+      "prompt": "Who was called a son of thunder?",
+      "options": [
+        "Philip",
+        "Thomas",
+        "Matthew",
+        "James"
+      ],
+      "correctIndex": 3,
+      "explanation": "James and John were called Boanerges.",
+      "reference": "Mark 3:17",
+      "difficulty": "Medium",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "James"
+    },
+    {
+      "id": "BQ-078-07",
+      "prompt": "Who was known as the disciple whom Jesus loved?",
+      "options": [
+        "Thomas",
+        "John",
+        "Peter",
+        "Judas"
+      ],
+      "correctIndex": 1,
+      "explanation": "John wrote of himself as the disciple Jesus loved.",
+      "reference": "John 21:20",
+      "difficulty": "Medium",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "John"
+    },
+    {
+      "id": "BQ-078-08",
+      "prompt": "Who replaced Judas among the apostles?",
+      "options": [
+        "Silas",
+        "Barnabas",
+        "Stephen",
+        "Matthias"
+      ],
+      "correctIndex": 3,
+      "explanation": "The disciples chose Matthias by lot.",
+      "reference": "Acts 1:26",
+      "difficulty": "Hard",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Matthias"
+    },
+    {
+      "id": "BQ-078-09",
+      "prompt": "Who was Saul before his conversion?",
+      "options": [
+        "A Roman centurion",
+        "A Samaritan merchant",
+        "A temple singer",
+        "A persecutor of Christians"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saul persecuted followers of Christ before conversion.",
+      "reference": "Acts 9:1",
+      "difficulty": "Hard",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "A persecutor of Christians"
+    },
+    {
+      "id": "BQ-078-10",
+      "prompt": "Who traveled with Paul to Lystra?",
+      "options": [
+        "Timothy",
+        "John Mark",
+        "Joseph",
+        "Gaius"
+      ],
+      "correctIndex": 0,
+      "explanation": "Timothy joined Paul and Silas in missionary work.",
+      "reference": "Acts 16:1",
+      "difficulty": "Hard",
+      "category": "Disciples and Apostles",
+      "testament": "Both",
+      "correctAnswer": "Timothy"
+    }
+  ]
+}

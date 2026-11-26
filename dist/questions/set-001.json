@@ -1,0 +1,176 @@
+{
+  "setId": 1,
+  "title": "Set 001",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Genesis?",
+      "options": [
+        "51",
+        "50",
+        "52",
+        "49"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Genesis contains 50 chapters.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Easy",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-01",
+      "correctAnswer": "50"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Genesis?",
+      "options": [
+        "Moses",
+        "Abraham",
+        "Solomon",
+        "Daniel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abraham is a principal figure or subject associated with Genesis.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Easy",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-02",
+      "correctAnswer": "Abraham"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Genesis?",
+      "options": [
+        "A census was taken in Rome",
+        "God created the world and formed the covenant families",
+        "A famine began in Egypt",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of Genesis is god created the world and formed the covenant families.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Easy",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-03",
+      "correctAnswer": "God created the world and formed the covenant families"
+    },
+    {
+      "prompt": "Which place is especially associated with Genesis?",
+      "options": [
+        "Corinth",
+        "Rome",
+        "Ur / Canaan",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ur / Canaan is a significant setting or destination associated with Genesis.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Medium",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-04",
+      "correctAnswer": "Ur / Canaan"
+    },
+    {
+      "prompt": "To which testament does Genesis belong?",
+      "options": [
+        "Neither testament",
+        "New Testament",
+        "Old Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Genesis is in the Old Testament.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Medium",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Genesis?",
+      "options": [
+        "Wisdom",
+        "Gospel",
+        "Pentateuch",
+        "Major Prophet"
+      ],
+      "correctIndex": 2,
+      "explanation": "Genesis is classified as pentateuch literature within Scripture.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Medium",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-06",
+      "correctAnswer": "Pentateuch"
+    },
+    {
+      "prompt": "Which KJV reference is found in Genesis?",
+      "options": [
+        "Genesis 12:1",
+        "Romans 8:28",
+        "Psalm 23:1",
+        "John 11:35"
+      ],
+      "correctIndex": 0,
+      "explanation": "Genesis 12:1 is a KJV verse from Genesis.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Medium",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-07",
+      "correctAnswer": "Genesis 12:1"
+    },
+    {
+      "prompt": "Which theme is especially connected with Genesis?",
+      "options": [
+        "Roman military life",
+        "Ancient trade routes",
+        "Creation and Patriarchs",
+        "Astronomical calculations"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of Genesis includes creation and patriarchs.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Hard",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-08",
+      "correctAnswer": "Creation and Patriarchs"
+    },
+    {
+      "prompt": "Which statement about Genesis is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has 50 chapters",
+        "It has no chapters"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Genesis contains 50 chapters.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Hard",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-09",
+      "correctAnswer": "It has 50 chapters"
+    },
+    {
+      "prompt": "Which book is Genesis?",
+      "options": [
+        "A lost gospel",
+        "A modern commentary",
+        "The book named in the question",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Genesis is the canonical book identified by this study set.",
+      "reference": "Genesis 12:1",
+      "difficulty": "Hard",
+      "category": "Creation and Patriarchs",
+      "testament": "Old Testament",
+      "id": "BQ-001-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "setId": 75,
+  "title": "Set 075",
+  "questions": [
+    {
+      "id": "BQ-075-01",
+      "prompt": "Who opens the seven-sealed scroll in Revelation?",
+      "options": [
+        "A Roman centurion",
+        "A red horse",
+        "The dragon",
+        "The Lamb"
+      ],
+      "correctIndex": 3,
+      "explanation": "A Lamb is depicted as opening the scroll in Revelation.",
+      "reference": "Revelation 5:6",
+      "difficulty": "Easy",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The Lamb"
+    },
+    {
+      "id": "BQ-075-02",
+      "prompt": "What came down from heaven in Revelation 21?",
+      "options": [
+        "The new Jerusalem",
+        "The temple veil",
+        "A golden ark",
+        "A Roman eagle"
+      ],
+      "correctIndex": 0,
+      "explanation": "John saw the holy city, the new Jerusalem, descend from God.",
+      "reference": "Revelation 21:2",
+      "difficulty": "Easy",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The new Jerusalem"
+    },
+    {
+      "id": "BQ-075-03",
+      "prompt": "What did John see after the first heaven passed away?",
+      "options": [
+        "A rebuilt Babylon",
+        "A golden kingdom on Earth",
+        "A new heaven and new earth",
+        "A second Eden only"
+      ],
+      "correctIndex": 2,
+      "explanation": "John saw a new heaven and a new earth after the former passed away.",
+      "reference": "Revelation 21:1",
+      "difficulty": "Easy",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "A new heaven and new earth"
+    },
+    {
+      "id": "BQ-075-04",
+      "prompt": "What will God wipe away in the new creation?",
+      "options": [
+        "Every river",
+        "Every tear",
+        "Every star",
+        "Every mountain"
+      ],
+      "correctIndex": 1,
+      "explanation": "God promises to wipe away every tear from believers' eyes.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Medium",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "Every tear"
+    },
+    {
+      "id": "BQ-075-05",
+      "prompt": "Who was thrown into the lake of fire?",
+      "options": [
+        "The Lamb",
+        "The twelve apostles",
+        "The beast",
+        "The seventy elders"
+      ],
+      "correctIndex": 2,
+      "explanation": "Revelation says the beast and false prophet were cast into the lake of fire.",
+      "reference": "Revelation 19:20",
+      "difficulty": "Medium",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The beast"
+    },
+    {
+      "id": "BQ-075-06",
+      "prompt": "What is the final enemy defeated?",
+      "options": [
+        "Sickness",
+        "Time",
+        "War",
+        "Death"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paul identifies death as the final enemy.",
+      "reference": "1 Corinthians 15:26",
+      "difficulty": "Medium",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "Death"
+    },
+    {
+      "id": "BQ-075-07",
+      "prompt": "What is the Christian hope of a future body called?",
+      "options": [
+        "Ascension only",
+        "Apotheosis",
+        "Resurrection",
+        "Reincarnation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Paul taught a resurrection body, sown in corruption and raised incorruption.",
+      "reference": "1 Corinthians 15:42",
+      "difficulty": "Medium",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "Resurrection"
+    },
+    {
+      "id": "BQ-075-08",
+      "prompt": "Who is the Alpha and Omega?",
+      "options": [
+        "The Lord God",
+        "The angel Michael",
+        "John the apostle",
+        "The angel Gabriel"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Lord God identifies Himself as the Alpha and Omega.",
+      "reference": "Revelation 1:8",
+      "difficulty": "Hard",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The Lord God"
+    },
+    {
+      "id": "BQ-075-09",
+      "prompt": "What is absent from the holy city?",
+      "options": [
+        "All people",
+        "The temple",
+        "The throne",
+        "The river"
+      ],
+      "correctIndex": 1,
+      "explanation": "John saw no temple in the holy city, for God and the Lamb are its temple.",
+      "reference": "Revelation 21:22",
+      "difficulty": "Hard",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The temple"
+    },
+    {
+      "id": "BQ-075-10",
+      "prompt": "What is the light of the holy city?",
+      "options": [
+        "The moon",
+        "Seven oil lamps",
+        "The glory of God",
+        "A Roman torch"
+      ],
+      "correctIndex": 2,
+      "explanation": "The glory of God lightens the holy city, and the Lamb is its lamp.",
+      "reference": "Revelation 21:23",
+      "difficulty": "Hard",
+      "category": "Hope and Revelation",
+      "testament": "Both",
+      "correctAnswer": "The glory of God"
+    }
+  ]
+}

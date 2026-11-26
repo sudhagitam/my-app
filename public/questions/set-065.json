@@ -1,0 +1,176 @@
+{
+  "setId": 65,
+  "title": "Set 065",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Jude?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "Genesis 1:1"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Jude contains 1 chapters.",
+      "reference": "Jude 1:3",
+      "difficulty": "Easy",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-01",
+      "correctAnswer": "1"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Jude?",
+      "options": [
+        "Peter",
+        "Daniel",
+        "Solomon",
+        "Jude"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jude is a principal figure or subject associated with Jude.",
+      "reference": "Jude 1:3",
+      "difficulty": "Easy",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-02",
+      "correctAnswer": "Jude"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Jude?",
+      "options": [
+        "A census was taken in Rome",
+        "The city of Corinth was founded",
+        "Noah built an ark",
+        "Jude urged believers to contend for the faith"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of Jude is jude urged believers to contend for the faith.",
+      "reference": "Jude 1:3",
+      "difficulty": "Easy",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-03",
+      "correctAnswer": "Jude urged believers to contend for the faith"
+    },
+    {
+      "prompt": "Which place is especially associated with Jude?",
+      "options": [
+        "Unknown",
+        "Egypt",
+        "Jerusalem",
+        "Babylon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unknown is a significant setting or destination associated with Jude.",
+      "reference": "Jude 1:3",
+      "difficulty": "Medium",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-04",
+      "correctAnswer": "Unknown"
+    },
+    {
+      "prompt": "To which testament does Jude belong?",
+      "options": [
+        "Apocrypha",
+        "New Testament",
+        "Old Testament",
+        "Neither testament"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jude is in the New Testament.",
+      "reference": "Jude 1:3",
+      "difficulty": "Medium",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Jude?",
+      "options": [
+        "Pauline Epistle",
+        "General Epistle",
+        "Major Prophet",
+        "Apocalyptic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jude is classified as general epistle literature within Scripture.",
+      "reference": "Jude 1:3",
+      "difficulty": "Medium",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-06",
+      "correctAnswer": "General Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in Jude?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "Jude 1:3",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jude 1:3 is a KJV verse from Jude.",
+      "reference": "Jude 1:3",
+      "difficulty": "Medium",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-07",
+      "correctAnswer": "Jude 1:3"
+    },
+    {
+      "prompt": "Which theme is especially connected with Jude?",
+      "options": [
+        "Foreign conquest only",
+        "Astronomical calculations",
+        "Ancient trade routes",
+        "Faith and Warning"
+      ],
+      "correctIndex": 3,
+      "explanation": "The central theme of Jude includes faith and warning.",
+      "reference": "Jude 1:3",
+      "difficulty": "Hard",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-08",
+      "correctAnswer": "Faith and Warning"
+    },
+    {
+      "prompt": "Which statement about Jude is accurate?",
+      "options": [
+        "It has 1 chapters",
+        "It has no chapters",
+        "It contains only one verse",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Jude contains 1 chapters.",
+      "reference": "Jude 1:3",
+      "difficulty": "Hard",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-09",
+      "correctAnswer": "It has 1 chapters"
+    },
+    {
+      "prompt": "Which book is Jude?",
+      "options": [
+        "An encyclopedia entry",
+        "A modern commentary",
+        "The book named in the question",
+        "A lost gospel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jude is the canonical book identified by this study set.",
+      "reference": "Jude 1:3",
+      "difficulty": "Hard",
+      "category": "Faith and Warning",
+      "testament": "New Testament",
+      "id": "BQ-065-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

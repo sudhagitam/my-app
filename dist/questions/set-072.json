@@ -1,0 +1,176 @@
+{
+  "setId": 72,
+  "title": "Set 072",
+  "questions": [
+    {
+      "id": "BQ-072-01",
+      "prompt": "What did Jesus call the greatest commandment?",
+      "options": [
+        "Give a tenth always",
+        "Keep the Sabbath only",
+        "Travel to Jerusalem",
+        "Love God with all your heart"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus identified wholehearted love for God as the greatest commandment.",
+      "reference": "Matthew 22:37",
+      "difficulty": "Easy",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Love God with all your heart"
+    },
+    {
+      "id": "BQ-072-02",
+      "prompt": "What did Jesus say about loving enemies?",
+      "options": [
+        "Punish them immediately",
+        "Ignore their needs",
+        "Avoid them entirely",
+        "Love them and pray for them"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus taught love and prayer for enemies.",
+      "reference": "Matthew 5:44",
+      "difficulty": "Easy",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Love them and pray for them"
+    },
+    {
+      "id": "BQ-072-03",
+      "prompt": "What did Jesus say is first in the kingdom?",
+      "options": [
+        "Seek the kingdom of God",
+        "Seek worldly riches",
+        "Seek fame",
+        "Seek military power"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus taught believers to seek God's kingdom first.",
+      "reference": "Matthew 6:33",
+      "difficulty": "Easy",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Seek the kingdom of God"
+    },
+    {
+      "id": "BQ-072-04",
+      "prompt": "Where did Jesus say treasure should be stored?",
+      "options": [
+        "In a hidden cave",
+        "In heaven",
+        "In Rome",
+        "On a mountain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus taught that enduring treasure is in heaven.",
+      "reference": "Matthew 6:20",
+      "difficulty": "Medium",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "In heaven"
+    },
+    {
+      "id": "BQ-072-05",
+      "prompt": "What did Jesus say believers must become like?",
+      "options": [
+        "Temple merchants",
+        "Roman rulers",
+        "Little children",
+        "Wealthy neighbors"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus taught humility and childlike trust.",
+      "reference": "Matthew 18:3",
+      "difficulty": "Medium",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Little children"
+    },
+    {
+      "id": "BQ-072-06",
+      "prompt": "What did Jesus say to the Samaritan woman about worship?",
+      "options": [
+        "Worship is only in Samaria",
+        "Worship requires no faith",
+        "Worship is only in Jerusalem",
+        "God seeks worship in spirit and truth"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus said true worshipers worship in spirit and truth.",
+      "reference": "John 4:23",
+      "difficulty": "Medium",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "God seeks worship in spirit and truth"
+    },
+    {
+      "id": "BQ-072-07",
+      "prompt": "What did Jesus say about carrying burdens?",
+      "options": [
+        "Come to Him for rest",
+        "Never seek help",
+        "Leave no burden to others",
+        "Carry only gold"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus invited the weary to come to Him for rest.",
+      "reference": "Matthew 11:28",
+      "difficulty": "Medium",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Come to Him for rest"
+    },
+    {
+      "id": "BQ-072-08",
+      "prompt": "What is the Golden Rule?",
+      "options": [
+        "Do to others as you would have them do",
+        "Return evil for evil",
+        "Keep every secret",
+        "Love only close friends"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus taught treating others as one wishes to be treated.",
+      "reference": "Matthew 7:12",
+      "difficulty": "Hard",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Do to others as you would have them do"
+    },
+    {
+      "id": "BQ-072-09",
+      "prompt": "What did Jesus call His followers to be in the world?",
+      "options": [
+        "Kings and judges",
+        "Salt and light",
+        "Merchants and builders",
+        "Silence and darkness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus described disciples as salt and light.",
+      "reference": "Matthew 5:13",
+      "difficulty": "Hard",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Salt and light"
+    },
+    {
+      "id": "BQ-072-10",
+      "prompt": "What should believers do in prayer?",
+      "options": [
+        "Pray sincerely to God",
+        "Pray only in public",
+        "Repeat words endlessly",
+        "Pray for show"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jesus taught sincere private prayer rather than show.",
+      "reference": "Matthew 6:6",
+      "difficulty": "Hard",
+      "category": "Teachings of Jesus",
+      "testament": "Both",
+      "correctAnswer": "Pray sincerely to God"
+    }
+  ]
+}

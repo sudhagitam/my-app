@@ -1,0 +1,176 @@
+{
+  "setId": 62,
+  "title": "Set 062",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 1 John?",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 John contains 5 chapters.",
+      "reference": "1 John 4:8",
+      "difficulty": "Easy",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-01",
+      "correctAnswer": "5"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 1 John?",
+      "options": [
+        "Paul",
+        "David",
+        "John",
+        "Peter"
+      ],
+      "correctIndex": 2,
+      "explanation": "John is a principal figure or subject associated with 1 John.",
+      "reference": "1 John 4:8",
+      "difficulty": "Easy",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-02",
+      "correctAnswer": "John"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 1 John?",
+      "options": [
+        "A famine began in Egypt",
+        "The city of Corinth was founded",
+        "Noah built an ark",
+        "John taught fellowship, love, and assurance of eternal life"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of 1 John is john taught fellowship, love, and assurance of eternal life.",
+      "reference": "1 John 4:8",
+      "difficulty": "Easy",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-03",
+      "correctAnswer": "John taught fellowship, love, and assurance of eternal life"
+    },
+    {
+      "prompt": "Which place is especially associated with 1 John?",
+      "options": [
+        "Ephesus",
+        "Corinth",
+        "Babylon",
+        "Patmos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ephesus is a significant setting or destination associated with 1 John.",
+      "reference": "1 John 4:8",
+      "difficulty": "Medium",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-04",
+      "correctAnswer": "Ephesus"
+    },
+    {
+      "prompt": "To which testament does 1 John belong?",
+      "options": [
+        "Apocrypha",
+        "Neither testament",
+        "Old Testament",
+        "New Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 John is in the New Testament.",
+      "reference": "1 John 4:8",
+      "difficulty": "Medium",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 1 John?",
+      "options": [
+        "Major Prophet",
+        "General Epistle",
+        "Apocalyptic",
+        "Wisdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 John is classified as general epistle literature within Scripture.",
+      "reference": "1 John 4:8",
+      "difficulty": "Medium",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-06",
+      "correctAnswer": "General Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 1 John?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "1 John 4:8",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 John 4:8 is a KJV verse from 1 John.",
+      "reference": "1 John 4:8",
+      "difficulty": "Medium",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-07",
+      "correctAnswer": "1 John 4:8"
+    },
+    {
+      "prompt": "Which theme is especially connected with 1 John?",
+      "options": [
+        "Foreign conquest only",
+        "Love and Assurance",
+        "Ancient trade routes",
+        "Roman military life"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of 1 John includes love and assurance.",
+      "reference": "1 John 4:8",
+      "difficulty": "Hard",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-08",
+      "correctAnswer": "Love and Assurance"
+    },
+    {
+      "prompt": "Which statement about 1 John is accurate?",
+      "options": [
+        "It has no chapters",
+        "It contains only one verse",
+        "It has 5 chapters",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 John contains 5 chapters.",
+      "reference": "1 John 4:8",
+      "difficulty": "Hard",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-09",
+      "correctAnswer": "It has 5 chapters"
+    },
+    {
+      "prompt": "Which book is 1 John?",
+      "options": [
+        "A lost gospel",
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A modern commentary"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 John is the canonical book identified by this study set.",
+      "reference": "1 John 4:8",
+      "difficulty": "Hard",
+      "category": "Love and Assurance",
+      "testament": "New Testament",
+      "id": "BQ-062-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

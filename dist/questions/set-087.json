@@ -1,0 +1,176 @@
+{
+  "setId": 87,
+  "title": "Set 087",
+  "questions": [
+    {
+      "id": "BQ-087-01",
+      "prompt": "Which book begins with 'In the beginning'? (Set 087)",
+      "options": [
+        "Revelation",
+        "Genesis",
+        "Matthew",
+        "Exodus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Genesis 1:1 begins with creation in the beginning.",
+      "reference": "Genesis 1:1",
+      "difficulty": "Easy",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "Genesis"
+    },
+    {
+      "id": "BQ-087-02",
+      "prompt": "Which verse is known as a summary of the Gospel? (Set 087)",
+      "options": [
+        "Psalm 1:1",
+        "Leviticus 1:1",
+        "John 3:16",
+        "Ecclesiastes 1:1"
+      ],
+      "correctIndex": 2,
+      "explanation": "John 3:16 explains God's love and the gift of eternal life.",
+      "reference": "John 3:16",
+      "difficulty": "Easy",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "John 3:16"
+    },
+    {
+      "id": "BQ-087-03",
+      "prompt": "Who said 'The Lord is my shepherd'? (Set 087)",
+      "options": [
+        "David",
+        "Moses",
+        "Paul",
+        "Solomon"
+      ],
+      "correctIndex": 0,
+      "explanation": "David wrote Psalm 23 about the Lord as shepherd.",
+      "reference": "Psalm 23:1",
+      "difficulty": "Easy",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "David"
+    },
+    {
+      "id": "BQ-087-04",
+      "prompt": "What must the righteous live by? (Set 087)",
+      "options": [
+        "Wealth",
+        "Sight alone",
+        "Faith",
+        "Military strength"
+      ],
+      "correctIndex": 2,
+      "explanation": "Habakkuk declared that the just live by faith.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Medium",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "Faith"
+    },
+    {
+      "id": "BQ-087-05",
+      "prompt": "What is the beginning of wisdom? (Set 087)",
+      "options": [
+        "Worldly knowledge",
+        "The fear of the Lord",
+        "Physical strength",
+        "Royal rank"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proverbs says the fear of the Lord is the beginning of wisdom.",
+      "reference": "Proverbs 9:10",
+      "difficulty": "Medium",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "The fear of the Lord"
+    },
+    {
+      "id": "BQ-087-06",
+      "prompt": "Who wrote many of the Psalms? (Set 087)",
+      "options": [
+        "Jeremiah",
+        "Solomon alone",
+        "Paul",
+        "David"
+      ],
+      "correctIndex": 3,
+      "explanation": "David is identified with many psalms, including Psalm 23.",
+      "reference": "Psalm 23:1",
+      "difficulty": "Medium",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "David"
+    },
+    {
+      "id": "BQ-087-07",
+      "prompt": "What is God's Word called in Psalm 119? (Set 087)",
+      "options": [
+        "A lamp to the feet",
+        "A stone shield",
+        "A royal sword",
+        "A golden crown"
+      ],
+      "correctIndex": 0,
+      "explanation": "Psalm 119:105 calls God's word a lamp and light.",
+      "reference": "Psalm 119:105",
+      "difficulty": "Medium",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "A lamp to the feet"
+    },
+    {
+      "id": "BQ-087-08",
+      "prompt": "What did God create on the seventh day? (Set 087)",
+      "options": [
+        "He rested",
+        "He built a temple",
+        "He divided the sea",
+        "He made man only"
+      ],
+      "correctIndex": 0,
+      "explanation": "God ended His work and rested on the seventh day.",
+      "reference": "Genesis 2:2",
+      "difficulty": "Hard",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "He rested"
+    },
+    {
+      "id": "BQ-087-09",
+      "prompt": "Who was the first man? (Set 087)",
+      "options": [
+        "Adam",
+        "Cain",
+        "Seth",
+        "Abel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adam was the first man created from the dust of the earth.",
+      "reference": "Genesis 2:7",
+      "difficulty": "Hard",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "Adam"
+    },
+    {
+      "id": "BQ-087-10",
+      "prompt": "Who was the first woman? (Set 087)",
+      "options": [
+        "Eve",
+        "Rachel",
+        "Sarah",
+        "Leah"
+      ],
+      "correctIndex": 0,
+      "explanation": "God created Eve from Adam's side.",
+      "reference": "Genesis 2:22",
+      "difficulty": "Hard",
+      "category": "Feasts and Holy Days",
+      "testament": "Both",
+      "correctAnswer": "Eve"
+    }
+  ]
+}

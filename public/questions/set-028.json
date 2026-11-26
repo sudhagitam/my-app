@@ -1,0 +1,176 @@
+{
+  "setId": 28,
+  "title": "Set 028",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Hosea?",
+      "options": [
+        "14",
+        "16",
+        "15",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Hosea contains 14 chapters.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-01",
+      "correctAnswer": "14"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Hosea?",
+      "options": [
+        "Joshua",
+        "Moses",
+        "Daniel",
+        "Hosea"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hosea is a principal figure or subject associated with Hosea.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-02",
+      "correctAnswer": "Hosea"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Hosea?",
+      "options": [
+        "Hosea's marriage illustrated God's enduring love",
+        "A famine began in Egypt",
+        "The city of Corinth was founded",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of Hosea is hosea's marriage illustrated god's enduring love.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-03",
+      "correctAnswer": "Hosea's marriage illustrated God's enduring love"
+    },
+    {
+      "prompt": "Which place is especially associated with Hosea?",
+      "options": [
+        "Egypt",
+        "Jerusalem",
+        "Babylon",
+        "Israel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Israel is a significant setting or destination associated with Hosea.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-04",
+      "correctAnswer": "Israel"
+    },
+    {
+      "prompt": "To which testament does Hosea belong?",
+      "options": [
+        "New Testament",
+        "Old Testament",
+        "Apocrypha",
+        "Neither testament"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hosea is in the Old Testament.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Hosea?",
+      "options": [
+        "Minor Prophet",
+        "Pentateuch",
+        "Apocalyptic",
+        "Wisdom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hosea is classified as minor prophet literature within Scripture.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-06",
+      "correctAnswer": "Minor Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Hosea?",
+      "options": [
+        "Hosea 6:6",
+        "Romans 8:28",
+        "John 11:35",
+        "Psalm 23:1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hosea 6:6 is a KJV verse from Hosea.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-07",
+      "correctAnswer": "Hosea 6:6"
+    },
+    {
+      "prompt": "Which theme is especially connected with Hosea?",
+      "options": [
+        "Foreign conquest only",
+        "Prophecy and Faithfulness",
+        "Ancient trade routes",
+        "Astronomical calculations"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of Hosea includes prophecy and faithfulness.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-08",
+      "correctAnswer": "Prophecy and Faithfulness"
+    },
+    {
+      "prompt": "Which statement about Hosea is accurate?",
+      "options": [
+        "It has no chapters",
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has 14 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Hosea contains 14 chapters.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-09",
+      "correctAnswer": "It has 14 chapters"
+    },
+    {
+      "prompt": "Which book is Hosea?",
+      "options": [
+        "An encyclopedia entry",
+        "A lost gospel",
+        "The book named in the question",
+        "A modern commentary"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hosea is the canonical book identified by this study set.",
+      "reference": "Hosea 6:6",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-028-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

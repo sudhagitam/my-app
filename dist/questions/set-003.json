@@ -1,0 +1,176 @@
+{
+  "setId": 3,
+  "title": "Set 003",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Leviticus?",
+      "options": [
+        "28",
+        "27",
+        "26",
+        "29"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Leviticus contains 27 chapters.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Easy",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-01",
+      "correctAnswer": "27"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Leviticus?",
+      "options": [
+        "Paul",
+        "Joshua",
+        "Peter",
+        "Moses"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moses is a principal figure or subject associated with Leviticus.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Easy",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-02",
+      "correctAnswer": "Moses"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Leviticus?",
+      "options": [
+        "God gave Israel instructions for worship and holiness",
+        "A famine began in Egypt",
+        "A census was taken in Rome",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of Leviticus is god gave israel instructions for worship and holiness.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Easy",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-03",
+      "correctAnswer": "God gave Israel instructions for worship and holiness"
+    },
+    {
+      "prompt": "Which place is especially associated with Leviticus?",
+      "options": [
+        "Rome",
+        "Patmos",
+        "Corinth",
+        "Mount Sinai"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mount Sinai is a significant setting or destination associated with Leviticus.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Medium",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-04",
+      "correctAnswer": "Mount Sinai"
+    },
+    {
+      "prompt": "To which testament does Leviticus belong?",
+      "options": [
+        "New Testament",
+        "Old Testament",
+        "Neither testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leviticus is in the Old Testament.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Medium",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Leviticus?",
+      "options": [
+        "Pentateuch",
+        "Pauline Epistle",
+        "Gospel",
+        "Apocalyptic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leviticus is classified as pentateuch literature within Scripture.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Medium",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-06",
+      "correctAnswer": "Pentateuch"
+    },
+    {
+      "prompt": "Which KJV reference is found in Leviticus?",
+      "options": [
+        "Leviticus 19:2",
+        "John 11:35",
+        "Romans 8:28",
+        "Psalm 23:1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leviticus 19:2 is a KJV verse from Leviticus.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Medium",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-07",
+      "correctAnswer": "Leviticus 19:2"
+    },
+    {
+      "prompt": "Which theme is especially connected with Leviticus?",
+      "options": [
+        "Ancient trade routes",
+        "Roman military life",
+        "Law and Worship",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of Leviticus includes law and worship.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Hard",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-08",
+      "correctAnswer": "Law and Worship"
+    },
+    {
+      "prompt": "Which statement about Leviticus is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 27 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Leviticus contains 27 chapters.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Hard",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-09",
+      "correctAnswer": "It has 27 chapters"
+    },
+    {
+      "prompt": "Which book is Leviticus?",
+      "options": [
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A lost gospel",
+        "A modern commentary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leviticus is the canonical book identified by this study set.",
+      "reference": "Leviticus 19:2",
+      "difficulty": "Hard",
+      "category": "Law and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-003-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

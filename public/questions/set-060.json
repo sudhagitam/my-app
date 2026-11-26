@@ -1,0 +1,176 @@
+{
+  "setId": 60,
+  "title": "Set 060",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 1 Peter?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of 1 Peter contains 5 chapters.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Easy",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-01",
+      "correctAnswer": "5"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 1 Peter?",
+      "options": [
+        "David",
+        "Peter",
+        "Joshua",
+        "Daniel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peter is a principal figure or subject associated with 1 Peter.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Easy",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-02",
+      "correctAnswer": "Peter"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 1 Peter?",
+      "options": [
+        "Peter encouraged believers facing suffering to hope in Christ",
+        "A famine began in Egypt",
+        "The wall of Jericho fell",
+        "A census was taken in Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of 1 Peter is peter encouraged believers facing suffering to hope in christ.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Easy",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-03",
+      "correctAnswer": "Peter encouraged believers facing suffering to hope in Christ"
+    },
+    {
+      "prompt": "Which place is especially associated with 1 Peter?",
+      "options": [
+        "Corinth",
+        "Egypt",
+        "Rome",
+        "Jerusalem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rome is a significant setting or destination associated with 1 Peter.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Medium",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-04",
+      "correctAnswer": "Rome"
+    },
+    {
+      "prompt": "To which testament does 1 Peter belong?",
+      "options": [
+        "Old Testament",
+        "Neither testament",
+        "New Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Peter is in the New Testament.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Medium",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 1 Peter?",
+      "options": [
+        "General Epistle",
+        "Apocalyptic",
+        "Pauline Epistle",
+        "Pentateuch"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Peter is classified as general epistle literature within Scripture.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Medium",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-06",
+      "correctAnswer": "General Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 1 Peter?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "1 Peter 5:7",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Peter 5:7 is a KJV verse from 1 Peter.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Medium",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-07",
+      "correctAnswer": "1 Peter 5:7"
+    },
+    {
+      "prompt": "Which theme is especially connected with 1 Peter?",
+      "options": [
+        "Hope and Suffering",
+        "Astronomical calculations",
+        "Roman military life",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of 1 Peter includes hope and suffering.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Hard",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-08",
+      "correctAnswer": "Hope and Suffering"
+    },
+    {
+      "prompt": "Which statement about 1 Peter is accurate?",
+      "options": [
+        "It has no chapters",
+        "It was written after Revelation",
+        "It has 5 chapters",
+        "It contains only one verse"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 Peter contains 5 chapters.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Hard",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-09",
+      "correctAnswer": "It has 5 chapters"
+    },
+    {
+      "prompt": "Which book is 1 Peter?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Peter is the canonical book identified by this study set.",
+      "reference": "1 Peter 5:7",
+      "difficulty": "Hard",
+      "category": "Hope and Suffering",
+      "testament": "New Testament",
+      "id": "BQ-060-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

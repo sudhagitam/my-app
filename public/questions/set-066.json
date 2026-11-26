@@ -1,0 +1,176 @@
+{
+  "setId": 66,
+  "title": "Set 066",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Revelation?",
+      "options": [
+        "24",
+        "22",
+        "23",
+        "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Revelation contains 22 chapters.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Easy",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-01",
+      "correctAnswer": "22"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Revelation?",
+      "options": [
+        "David",
+        "Paul",
+        "Daniel",
+        "John"
+      ],
+      "correctIndex": 3,
+      "explanation": "John is a principal figure or subject associated with Revelation.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Easy",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-02",
+      "correctAnswer": "John"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Revelation?",
+      "options": [
+        "A famine began in Egypt",
+        "John saw visions of Christ's victory and the new creation",
+        "Noah built an ark",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of Revelation is john saw visions of christ's victory and the new creation.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Easy",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-03",
+      "correctAnswer": "John saw visions of Christ's victory and the new creation"
+    },
+    {
+      "prompt": "Which place is especially associated with Revelation?",
+      "options": [
+        "Jerusalem",
+        "Patmos",
+        "Babylon",
+        "Egypt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Patmos is a significant setting or destination associated with Revelation.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Medium",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-04",
+      "correctAnswer": "Patmos"
+    },
+    {
+      "prompt": "To which testament does Revelation belong?",
+      "options": [
+        "Apocrypha",
+        "Neither testament",
+        "Old Testament",
+        "New Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Revelation is in the New Testament.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Medium",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Revelation?",
+      "options": [
+        "Pauline Epistle",
+        "Gospel",
+        "Pentateuch",
+        "Apocalyptic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Revelation is classified as apocalyptic literature within Scripture.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Medium",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-06",
+      "correctAnswer": "Apocalyptic"
+    },
+    {
+      "prompt": "Which KJV reference is found in Revelation?",
+      "options": [
+        "Romans 8:28",
+        "Revelation 21:4",
+        "Psalm 23:1",
+        "John 11:35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revelation 21:4 is a KJV verse from Revelation.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Medium",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-07",
+      "correctAnswer": "Revelation 21:4"
+    },
+    {
+      "prompt": "Which theme is especially connected with Revelation?",
+      "options": [
+        "Ancient trade routes",
+        "Roman military life",
+        "Prophecy and Eternal Hope",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of Revelation includes prophecy and eternal hope.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Hard",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-08",
+      "correctAnswer": "Prophecy and Eternal Hope"
+    },
+    {
+      "prompt": "Which statement about Revelation is accurate?",
+      "options": [
+        "It has no chapters",
+        "It has 22 chapters",
+        "It was written after Revelation",
+        "It contains only one verse"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Revelation contains 22 chapters.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Hard",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-09",
+      "correctAnswer": "It has 22 chapters"
+    },
+    {
+      "prompt": "Which book is Revelation?",
+      "options": [
+        "An encyclopedia entry",
+        "The book named in the question",
+        "A lost gospel",
+        "A modern commentary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revelation is the canonical book identified by this study set.",
+      "reference": "Revelation 21:4",
+      "difficulty": "Hard",
+      "category": "Prophecy and Eternal Hope",
+      "testament": "New Testament",
+      "id": "BQ-066-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

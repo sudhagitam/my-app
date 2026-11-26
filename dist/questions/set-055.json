@@ -1,0 +1,176 @@
+{
+  "setId": 55,
+  "title": "Set 055",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 2 Timothy?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 2 Timothy contains 4 chapters.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-01",
+      "correctAnswer": "4"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 2 Timothy?",
+      "options": [
+        "David",
+        "Peter",
+        "Paul / Timothy",
+        "Joshua"
+      ],
+      "correctIndex": 2,
+      "explanation": "Paul / Timothy is a principal figure or subject associated with 2 Timothy.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-02",
+      "correctAnswer": "Paul / Timothy"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 2 Timothy?",
+      "options": [
+        "A famine began in Egypt",
+        "The wall of Jericho fell",
+        "Paul urged Timothy to remain faithful to Scripture",
+        "The city of Corinth was founded"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of 2 Timothy is paul urged timothy to remain faithful to scripture.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-03",
+      "correctAnswer": "Paul urged Timothy to remain faithful to Scripture"
+    },
+    {
+      "prompt": "Which place is especially associated with 2 Timothy?",
+      "options": [
+        "Ephesus",
+        "Babylon",
+        "Corinth",
+        "Patmos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ephesus is a significant setting or destination associated with 2 Timothy.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-04",
+      "correctAnswer": "Ephesus"
+    },
+    {
+      "prompt": "To which testament does 2 Timothy belong?",
+      "options": [
+        "New Testament",
+        "Neither testament",
+        "Old Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 Timothy is in the New Testament.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 2 Timothy?",
+      "options": [
+        "Apocalyptic",
+        "Pauline Epistle",
+        "Gospel",
+        "Pastoral Epistle"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 Timothy is classified as pastoral epistle literature within Scripture.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-06",
+      "correctAnswer": "Pastoral Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 2 Timothy?",
+      "options": [
+        "Psalm 23:1",
+        "Romans 8:28",
+        "2 Timothy 3:16",
+        "John 11:35"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Timothy 3:16 is a KJV verse from 2 Timothy.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-07",
+      "correctAnswer": "2 Timothy 3:16"
+    },
+    {
+      "prompt": "Which theme is especially connected with 2 Timothy?",
+      "options": [
+        "Ancient trade routes",
+        "Church Leadership",
+        "Foreign conquest only",
+        "Roman military life"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of 2 Timothy includes church leadership.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-08",
+      "correctAnswer": "Church Leadership"
+    },
+    {
+      "prompt": "Which statement about 2 Timothy is accurate?",
+      "options": [
+        "It has no chapters",
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has 4 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of 2 Timothy contains 4 chapters.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-09",
+      "correctAnswer": "It has 4 chapters"
+    },
+    {
+      "prompt": "Which book is 2 Timothy?",
+      "options": [
+        "A lost gospel",
+        "An encyclopedia entry",
+        "The book named in the question",
+        "A modern commentary"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Timothy is the canonical book identified by this study set.",
+      "reference": "2 Timothy 3:16",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-055-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

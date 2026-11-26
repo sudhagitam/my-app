@@ -1,0 +1,176 @@
+{
+  "setId": 36,
+  "title": "Set 036",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Zephaniah?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Zephaniah contains 3 chapters.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Easy",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-01",
+      "correctAnswer": "3"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Zephaniah?",
+      "options": [
+        "Solomon",
+        "David",
+        "Daniel",
+        "Zephaniah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zephaniah is a principal figure or subject associated with Zephaniah.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Easy",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-02",
+      "correctAnswer": "Zephaniah"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Zephaniah?",
+      "options": [
+        "A famine began in Egypt",
+        "Noah built an ark",
+        "The wall of Jericho fell",
+        "Zephaniah warned of the Day of the LORD"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of Zephaniah is zephaniah warned of the day of the lord.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Easy",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-03",
+      "correctAnswer": "Zephaniah warned of the Day of the LORD"
+    },
+    {
+      "prompt": "Which place is especially associated with Zephaniah?",
+      "options": [
+        "Corinth",
+        "Jerusalem",
+        "Judah",
+        "Rome"
+      ],
+      "correctIndex": 2,
+      "explanation": "Judah is a significant setting or destination associated with Zephaniah.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Medium",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-04",
+      "correctAnswer": "Judah"
+    },
+    {
+      "prompt": "To which testament does Zephaniah belong?",
+      "options": [
+        "Neither testament",
+        "Old Testament",
+        "Apocrypha",
+        "New Testament"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zephaniah is in the Old Testament.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Medium",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Zephaniah?",
+      "options": [
+        "Wisdom",
+        "Gospel",
+        "Major Prophet",
+        "Minor Prophet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zephaniah is classified as minor prophet literature within Scripture.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Medium",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-06",
+      "correctAnswer": "Minor Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Zephaniah?",
+      "options": [
+        "Zephaniah 3:17",
+        "John 11:35",
+        "Psalm 23:1",
+        "Romans 8:28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zephaniah 3:17 is a KJV verse from Zephaniah.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Medium",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-07",
+      "correctAnswer": "Zephaniah 3:17"
+    },
+    {
+      "prompt": "Which theme is especially connected with Zephaniah?",
+      "options": [
+        "Astronomical calculations",
+        "Foreign conquest only",
+        "Roman military life",
+        "Prophecy and the Day of the Lord"
+      ],
+      "correctIndex": 3,
+      "explanation": "The central theme of Zephaniah includes prophecy and the day of the lord.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Hard",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-08",
+      "correctAnswer": "Prophecy and the Day of the Lord"
+    },
+    {
+      "prompt": "Which statement about Zephaniah is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has 3 chapters",
+        "It was written after Revelation",
+        "It has no chapters"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Zephaniah contains 3 chapters.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Hard",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-09",
+      "correctAnswer": "It has 3 chapters"
+    },
+    {
+      "prompt": "Which book is Zephaniah?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "A modern commentary",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zephaniah is the canonical book identified by this study set.",
+      "reference": "Zephaniah 3:17",
+      "difficulty": "Hard",
+      "category": "Prophecy and the Day of the Lord",
+      "testament": "Old Testament",
+      "id": "BQ-036-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

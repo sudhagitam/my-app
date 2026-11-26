@@ -1,0 +1,176 @@
+{
+  "setId": 24,
+  "title": "Set 024",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Jeremiah?",
+      "options": [
+        "52",
+        "53",
+        "54",
+        "51"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Jeremiah contains 52 chapters.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Easy",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-01",
+      "correctAnswer": "52"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Jeremiah?",
+      "options": [
+        "Solomon",
+        "Paul",
+        "Peter",
+        "Jeremiah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jeremiah is a principal figure or subject associated with Jeremiah.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Easy",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-02",
+      "correctAnswer": "Jeremiah"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Jeremiah?",
+      "options": [
+        "Noah built an ark",
+        "The city of Corinth was founded",
+        "Jeremiah warned Judah of judgment and promised a new covenant",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of Jeremiah is jeremiah warned judah of judgment and promised a new covenant.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Easy",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-03",
+      "correctAnswer": "Jeremiah warned Judah of judgment and promised a new covenant"
+    },
+    {
+      "prompt": "Which place is especially associated with Jeremiah?",
+      "options": [
+        "Judah",
+        "Babylon",
+        "Rome",
+        "Egypt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Judah is a significant setting or destination associated with Jeremiah.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Medium",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-04",
+      "correctAnswer": "Judah"
+    },
+    {
+      "prompt": "To which testament does Jeremiah belong?",
+      "options": [
+        "Neither testament",
+        "New Testament",
+        "Apocrypha",
+        "Old Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jeremiah is in the Old Testament.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Medium",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Jeremiah?",
+      "options": [
+        "Gospel",
+        "Major Prophet",
+        "Pentateuch",
+        "Apocalyptic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jeremiah is classified as major prophet literature within Scripture.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Medium",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-06",
+      "correctAnswer": "Major Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Jeremiah?",
+      "options": [
+        "Jeremiah 31:31",
+        "Romans 8:28",
+        "Psalm 23:1",
+        "John 11:35"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jeremiah 31:31 is a KJV verse from Jeremiah.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Medium",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-07",
+      "correctAnswer": "Jeremiah 31:31"
+    },
+    {
+      "prompt": "Which theme is especially connected with Jeremiah?",
+      "options": [
+        "Prophecy and Restoration",
+        "Foreign conquest only",
+        "Astronomical calculations",
+        "Roman military life"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Jeremiah includes prophecy and restoration.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Hard",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-08",
+      "correctAnswer": "Prophecy and Restoration"
+    },
+    {
+      "prompt": "Which statement about Jeremiah is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 52 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Jeremiah contains 52 chapters.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Hard",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-09",
+      "correctAnswer": "It has 52 chapters"
+    },
+    {
+      "prompt": "Which book is Jeremiah?",
+      "options": [
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jeremiah is the canonical book identified by this study set.",
+      "reference": "Jeremiah 31:31",
+      "difficulty": "Hard",
+      "category": "Prophecy and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-024-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

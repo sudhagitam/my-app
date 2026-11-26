@@ -1,0 +1,176 @@
+{
+  "setId": 2,
+  "title": "Set 002",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Exodus?",
+      "options": [
+        "40",
+        "41",
+        "42",
+        "39"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Exodus contains 40 chapters.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-01",
+      "correctAnswer": "40"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Exodus?",
+      "options": [
+        "Paul",
+        "Joshua",
+        "David",
+        "Moses"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moses is a principal figure or subject associated with Exodus.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-02",
+      "correctAnswer": "Moses"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Exodus?",
+      "options": [
+        "The city of Corinth was founded",
+        "The Israelites left Egypt after the Passover",
+        "The wall of Jericho fell",
+        "Noah built an ark"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of Exodus is the israelites left egypt after the passover.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-03",
+      "correctAnswer": "The Israelites left Egypt after the Passover"
+    },
+    {
+      "prompt": "Which place is especially associated with Exodus?",
+      "options": [
+        "Jerusalem",
+        "Egypt / Sinai",
+        "Egypt",
+        "Patmos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Egypt / Sinai is a significant setting or destination associated with Exodus.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-04",
+      "correctAnswer": "Egypt / Sinai"
+    },
+    {
+      "prompt": "To which testament does Exodus belong?",
+      "options": [
+        "New Testament",
+        "Neither testament",
+        "Apocrypha",
+        "Old Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exodus is in the Old Testament.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Exodus?",
+      "options": [
+        "Apocalyptic",
+        "Pentateuch",
+        "Gospel",
+        "Major Prophet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exodus is classified as pentateuch literature within Scripture.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-06",
+      "correctAnswer": "Pentateuch"
+    },
+    {
+      "prompt": "Which KJV reference is found in Exodus?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "Romans 8:28",
+        "Exodus 14:21"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exodus 14:21 is a KJV verse from Exodus.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-07",
+      "correctAnswer": "Exodus 14:21"
+    },
+    {
+      "prompt": "Which theme is especially connected with Exodus?",
+      "options": [
+        "Old Testament History",
+        "Roman military life",
+        "Foreign conquest only",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Exodus includes old testament history.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-08",
+      "correctAnswer": "Old Testament History"
+    },
+    {
+      "prompt": "Which statement about Exodus is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has 40 chapters",
+        "It has no chapters"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Exodus contains 40 chapters.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-09",
+      "correctAnswer": "It has 40 chapters"
+    },
+    {
+      "prompt": "Which book is Exodus?",
+      "options": [
+        "A lost gospel",
+        "The book named in the question",
+        "A modern commentary",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exodus is the canonical book identified by this study set.",
+      "reference": "Exodus 14:21",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-002-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

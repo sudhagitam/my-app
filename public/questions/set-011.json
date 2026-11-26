@@ -1,0 +1,176 @@
+{
+  "setId": 11,
+  "title": "Set 011",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 1 Kings?",
+      "options": [
+        "23",
+        "22",
+        "21",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of 1 Kings contains 22 chapters.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Easy",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-01",
+      "correctAnswer": "22"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 1 Kings?",
+      "options": [
+        "Paul",
+        "Peter",
+        "Solomon",
+        "David"
+      ],
+      "correctIndex": 2,
+      "explanation": "Solomon is a principal figure or subject associated with 1 Kings.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Easy",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-02",
+      "correctAnswer": "Solomon"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 1 Kings?",
+      "options": [
+        "A famine began in Egypt",
+        "Solomon built the temple in Jerusalem",
+        "A census was taken in Rome",
+        "Noah built an ark"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of 1 Kings is solomon built the temple in jerusalem.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Easy",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-03",
+      "correctAnswer": "Solomon built the temple in Jerusalem"
+    },
+    {
+      "prompt": "Which place is especially associated with 1 Kings?",
+      "options": [
+        "Jerusalem",
+        "Rome",
+        "Babylon",
+        "Corinth"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jerusalem is a significant setting or destination associated with 1 Kings.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Medium",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-04",
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "prompt": "To which testament does 1 Kings belong?",
+      "options": [
+        "New Testament",
+        "Apocrypha",
+        "Old Testament",
+        "Neither testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Kings is in the Old Testament.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Medium",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 1 Kings?",
+      "options": [
+        "Apocalyptic",
+        "Gospel",
+        "Historical",
+        "Major Prophet"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Kings is classified as historical literature within Scripture.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Medium",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-06",
+      "correctAnswer": "Historical"
+    },
+    {
+      "prompt": "Which KJV reference is found in 1 Kings?",
+      "options": [
+        "1 Kings 8:27",
+        "Psalm 23:1",
+        "Romans 8:28",
+        "John 11:35"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Kings 8:27 is a KJV verse from 1 Kings.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Medium",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-07",
+      "correctAnswer": "1 Kings 8:27"
+    },
+    {
+      "prompt": "Which theme is especially connected with 1 Kings?",
+      "options": [
+        "Kings and Prophets",
+        "Ancient trade routes",
+        "Foreign conquest only",
+        "Roman military life"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of 1 Kings includes kings and prophets.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Hard",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-08",
+      "correctAnswer": "Kings and Prophets"
+    },
+    {
+      "prompt": "Which statement about 1 Kings is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 22 chapters",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 Kings contains 22 chapters.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Hard",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-09",
+      "correctAnswer": "It has 22 chapters"
+    },
+    {
+      "prompt": "Which book is 1 Kings?",
+      "options": [
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 Kings is the canonical book identified by this study set.",
+      "reference": "1 Kings 8:27",
+      "difficulty": "Hard",
+      "category": "Kings and Prophets",
+      "testament": "Old Testament",
+      "id": "BQ-011-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

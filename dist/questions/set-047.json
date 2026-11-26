@@ -1,0 +1,176 @@
+{
+  "setId": 47,
+  "title": "Set 047",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 2 Corinthians?",
+      "options": [
+        "14",
+        "12",
+        "15",
+        "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of 2 Corinthians contains 13 chapters.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Easy",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-01",
+      "correctAnswer": "13"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 2 Corinthians?",
+      "options": [
+        "Paul",
+        "Peter",
+        "Joshua",
+        "Moses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paul is a principal figure or subject associated with 2 Corinthians.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Easy",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-02",
+      "correctAnswer": "Paul"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 2 Corinthians?",
+      "options": [
+        "Paul defended his ministry and described grace in weakness",
+        "Noah built an ark",
+        "A famine began in Egypt",
+        "A census was taken in Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of 2 Corinthians is paul defended his ministry and described grace in weakness.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Easy",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-03",
+      "correctAnswer": "Paul defended his ministry and described grace in weakness"
+    },
+    {
+      "prompt": "Which place is especially associated with 2 Corinthians?",
+      "options": [
+        "Rome",
+        "Patmos",
+        "Jerusalem",
+        "Corinth"
+      ],
+      "correctIndex": 3,
+      "explanation": "Corinth is a significant setting or destination associated with 2 Corinthians.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Medium",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-04",
+      "correctAnswer": "Corinth"
+    },
+    {
+      "prompt": "To which testament does 2 Corinthians belong?",
+      "options": [
+        "New Testament",
+        "Old Testament",
+        "Neither testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 Corinthians is in the New Testament.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Medium",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 2 Corinthians?",
+      "options": [
+        "Pentateuch",
+        "Pauline Epistle",
+        "Gospel",
+        "Wisdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 Corinthians is classified as pauline epistle literature within Scripture.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Medium",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-06",
+      "correctAnswer": "Pauline Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 2 Corinthians?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "2 Corinthians 12:9",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Corinthians 12:9 is a KJV verse from 2 Corinthians.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Medium",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-07",
+      "correctAnswer": "2 Corinthians 12:9"
+    },
+    {
+      "prompt": "Which theme is especially connected with 2 Corinthians?",
+      "options": [
+        "Roman military life",
+        "Foreign conquest only",
+        "Christian Living",
+        "Astronomical calculations"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of 2 Corinthians includes christian living.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Hard",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-08",
+      "correctAnswer": "Christian Living"
+    },
+    {
+      "prompt": "Which statement about 2 Corinthians is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has 13 chapters",
+        "It was written after Revelation",
+        "It has no chapters"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of 2 Corinthians contains 13 chapters.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Hard",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-09",
+      "correctAnswer": "It has 13 chapters"
+    },
+    {
+      "prompt": "Which book is 2 Corinthians?",
+      "options": [
+        "A modern commentary",
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A lost gospel"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 Corinthians is the canonical book identified by this study set.",
+      "reference": "2 Corinthians 12:9",
+      "difficulty": "Hard",
+      "category": "Christian Living",
+      "testament": "New Testament",
+      "id": "BQ-047-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

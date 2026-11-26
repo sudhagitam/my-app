@@ -1,0 +1,176 @@
+{
+  "setId": 4,
+  "title": "Set 004",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Numbers?",
+      "options": [
+        "35",
+        "38",
+        "36",
+        "37"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Numbers contains 36 chapters.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-01",
+      "correctAnswer": "36"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Numbers?",
+      "options": [
+        "Peter",
+        "Daniel",
+        "Moses",
+        "Paul"
+      ],
+      "correctIndex": 2,
+      "explanation": "Moses is a principal figure or subject associated with Numbers.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-02",
+      "correctAnswer": "Moses"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Numbers?",
+      "options": [
+        "A famine began in Egypt",
+        "The wall of Jericho fell",
+        "Israel journeyed through the wilderness",
+        "A census was taken in Rome"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of Numbers is israel journeyed through the wilderness.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Easy",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-03",
+      "correctAnswer": "Israel journeyed through the wilderness"
+    },
+    {
+      "prompt": "Which place is especially associated with Numbers?",
+      "options": [
+        "Patmos",
+        "Rome",
+        "Egypt",
+        "Sinai / Kadesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sinai / Kadesh is a significant setting or destination associated with Numbers.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-04",
+      "correctAnswer": "Sinai / Kadesh"
+    },
+    {
+      "prompt": "To which testament does Numbers belong?",
+      "options": [
+        "New Testament",
+        "Apocrypha",
+        "Old Testament",
+        "Neither testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "Numbers is in the Old Testament.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Numbers?",
+      "options": [
+        "Pentateuch",
+        "Major Prophet",
+        "Wisdom",
+        "Gospel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Numbers is classified as pentateuch literature within Scripture.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-06",
+      "correctAnswer": "Pentateuch"
+    },
+    {
+      "prompt": "Which KJV reference is found in Numbers?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "Romans 8:28",
+        "Numbers 14:2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Numbers 14:2 is a KJV verse from Numbers.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Medium",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-07",
+      "correctAnswer": "Numbers 14:2"
+    },
+    {
+      "prompt": "Which theme is especially connected with Numbers?",
+      "options": [
+        "Old Testament History",
+        "Ancient trade routes",
+        "Foreign conquest only",
+        "Roman military life"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Numbers includes old testament history.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-08",
+      "correctAnswer": "Old Testament History"
+    },
+    {
+      "prompt": "Which statement about Numbers is accurate?",
+      "options": [
+        "It has 36 chapters",
+        "It has no chapters",
+        "It contains only one verse",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Numbers contains 36 chapters.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-09",
+      "correctAnswer": "It has 36 chapters"
+    },
+    {
+      "prompt": "Which book is Numbers?",
+      "options": [
+        "A lost gospel",
+        "A modern commentary",
+        "An encyclopedia entry",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "Numbers is the canonical book identified by this study set.",
+      "reference": "Numbers 14:2",
+      "difficulty": "Hard",
+      "category": "Old Testament History",
+      "testament": "Old Testament",
+      "id": "BQ-004-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

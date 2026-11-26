@@ -1,0 +1,176 @@
+{
+  "setId": 45,
+  "title": "Set 045",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Romans?",
+      "options": [
+        "16",
+        "18",
+        "15",
+        "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Romans contains 16 chapters.",
+      "reference": "Romans 8:28",
+      "difficulty": "Easy",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-01",
+      "correctAnswer": "16"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Romans?",
+      "options": [
+        "Solomon",
+        "Paul",
+        "Daniel",
+        "Moses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul is a principal figure or subject associated with Romans.",
+      "reference": "Romans 8:28",
+      "difficulty": "Easy",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-02",
+      "correctAnswer": "Paul"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Romans?",
+      "options": [
+        "Noah built an ark",
+        "Paul explained justification and life in Christ",
+        "The wall of Jericho fell",
+        "The city of Corinth was founded"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of Romans is paul explained justification and life in christ.",
+      "reference": "Romans 8:28",
+      "difficulty": "Easy",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-03",
+      "correctAnswer": "Paul explained justification and life in Christ"
+    },
+    {
+      "prompt": "Which place is especially associated with Romans?",
+      "options": [
+        "Rome",
+        "Jerusalem",
+        "Babylon",
+        "Egypt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rome is a significant setting or destination associated with Romans.",
+      "reference": "Romans 8:28",
+      "difficulty": "Medium",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-04",
+      "correctAnswer": "Rome"
+    },
+    {
+      "prompt": "To which testament does Romans belong?",
+      "options": [
+        "Neither testament",
+        "Old Testament",
+        "Apocrypha",
+        "New Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Romans is in the New Testament.",
+      "reference": "Romans 8:28",
+      "difficulty": "Medium",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Romans?",
+      "options": [
+        "Wisdom",
+        "Gospel",
+        "Pentateuch",
+        "Pauline Epistle"
+      ],
+      "correctIndex": 3,
+      "explanation": "Romans is classified as pauline epistle literature within Scripture.",
+      "reference": "Romans 8:28",
+      "difficulty": "Medium",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-06",
+      "correctAnswer": "Pauline Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in Romans?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "Romans 8:28",
+        "Genesis 1:1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Romans 8:28 is a KJV verse from Romans.",
+      "reference": "Romans 8:28",
+      "difficulty": "Medium",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-07",
+      "correctAnswer": "Romans 8:28"
+    },
+    {
+      "prompt": "Which theme is especially connected with Romans?",
+      "options": [
+        "Ancient trade routes",
+        "Theology and Salvation",
+        "Foreign conquest only",
+        "Astronomical calculations"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of Romans includes theology and salvation.",
+      "reference": "Romans 8:28",
+      "difficulty": "Hard",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-08",
+      "correctAnswer": "Theology and Salvation"
+    },
+    {
+      "prompt": "Which statement about Romans is accurate?",
+      "options": [
+        "It has no chapters",
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has 16 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Romans contains 16 chapters.",
+      "reference": "Romans 8:28",
+      "difficulty": "Hard",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-09",
+      "correctAnswer": "It has 16 chapters"
+    },
+    {
+      "prompt": "Which book is Romans?",
+      "options": [
+        "An encyclopedia entry",
+        "A lost gospel",
+        "A modern commentary",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "Romans is the canonical book identified by this study set.",
+      "reference": "Romans 8:28",
+      "difficulty": "Hard",
+      "category": "Theology and Salvation",
+      "testament": "New Testament",
+      "id": "BQ-045-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

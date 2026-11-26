@@ -1,0 +1,176 @@
+{
+  "setId": 13,
+  "title": "Set 013",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 1 Chronicles?",
+      "options": [
+        "29",
+        "30",
+        "31",
+        "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of 1 Chronicles contains 29 chapters.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Easy",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-01",
+      "correctAnswer": "29"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 1 Chronicles?",
+      "options": [
+        "David",
+        "Moses",
+        "Joshua",
+        "Paul"
+      ],
+      "correctIndex": 0,
+      "explanation": "David is a principal figure or subject associated with 1 Chronicles.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Easy",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-02",
+      "correctAnswer": "David"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 1 Chronicles?",
+      "options": [
+        "The city of Corinth was founded",
+        "Noah built an ark",
+        "A famine began in Egypt",
+        "The account of David's reign and temple preparation"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of 1 Chronicles is the account of david's reign and temple preparation.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Easy",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-03",
+      "correctAnswer": "The account of David's reign and temple preparation"
+    },
+    {
+      "prompt": "Which place is especially associated with 1 Chronicles?",
+      "options": [
+        "Patmos",
+        "Rome",
+        "Corinth",
+        "Jerusalem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jerusalem is a significant setting or destination associated with 1 Chronicles.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Medium",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-04",
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "prompt": "To which testament does 1 Chronicles belong?",
+      "options": [
+        "New Testament",
+        "Neither testament",
+        "Old Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Chronicles is in the Old Testament.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Medium",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 1 Chronicles?",
+      "options": [
+        "Historical",
+        "Pentateuch",
+        "Pauline Epistle",
+        "Major Prophet"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Chronicles is classified as historical literature within Scripture.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Medium",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-06",
+      "correctAnswer": "Historical"
+    },
+    {
+      "prompt": "Which KJV reference is found in 1 Chronicles?",
+      "options": [
+        "Psalm 23:1",
+        "Romans 8:28",
+        "1 Chronicles 16:11",
+        "John 11:35"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Chronicles 16:11 is a KJV verse from 1 Chronicles.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Medium",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-07",
+      "correctAnswer": "1 Chronicles 16:11"
+    },
+    {
+      "prompt": "Which theme is especially connected with 1 Chronicles?",
+      "options": [
+        "Astronomical calculations",
+        "Kings and Worship",
+        "Foreign conquest only",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of 1 Chronicles includes kings and worship.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Hard",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-08",
+      "correctAnswer": "Kings and Worship"
+    },
+    {
+      "prompt": "Which statement about 1 Chronicles is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 29 chapters",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 Chronicles contains 29 chapters.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Hard",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-09",
+      "correctAnswer": "It has 29 chapters"
+    },
+    {
+      "prompt": "Which book is 1 Chronicles?",
+      "options": [
+        "A modern commentary",
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A lost gospel"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 Chronicles is the canonical book identified by this study set.",
+      "reference": "1 Chronicles 16:11",
+      "difficulty": "Hard",
+      "category": "Kings and Worship",
+      "testament": "Old Testament",
+      "id": "BQ-013-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

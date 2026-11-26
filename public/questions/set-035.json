@@ -1,0 +1,176 @@
+{
+  "setId": 35,
+  "title": "Set 035",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Habakkuk?",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Habakkuk contains 3 chapters.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Easy",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-01",
+      "correctAnswer": "3"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Habakkuk?",
+      "options": [
+        "Peter",
+        "Moses",
+        "Solomon",
+        "Habakkuk"
+      ],
+      "correctIndex": 3,
+      "explanation": "Habakkuk is a principal figure or subject associated with Habakkuk.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Easy",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-02",
+      "correctAnswer": "Habakkuk"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Habakkuk?",
+      "options": [
+        "Habakkuk questioned God and learned to trust Him",
+        "A census was taken in Rome",
+        "The city of Corinth was founded",
+        "Noah built an ark"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of Habakkuk is habakkuk questioned god and learned to trust him.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Easy",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-03",
+      "correctAnswer": "Habakkuk questioned God and learned to trust Him"
+    },
+    {
+      "prompt": "Which place is especially associated with Habakkuk?",
+      "options": [
+        "Corinth",
+        "Rome",
+        "Judah",
+        "Patmos"
+      ],
+      "correctIndex": 2,
+      "explanation": "Judah is a significant setting or destination associated with Habakkuk.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Medium",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-04",
+      "correctAnswer": "Judah"
+    },
+    {
+      "prompt": "To which testament does Habakkuk belong?",
+      "options": [
+        "Neither testament",
+        "New Testament",
+        "Apocrypha",
+        "Old Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Habakkuk is in the Old Testament.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Medium",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Habakkuk?",
+      "options": [
+        "Minor Prophet",
+        "Gospel",
+        "Apocalyptic",
+        "Pauline Epistle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habakkuk is classified as minor prophet literature within Scripture.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Medium",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-06",
+      "correctAnswer": "Minor Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Habakkuk?",
+      "options": [
+        "Psalm 23:1",
+        "Habakkuk 2:4",
+        "John 11:35",
+        "Romans 8:28"
+      ],
+      "correctIndex": 1,
+      "explanation": "Habakkuk 2:4 is a KJV verse from Habakkuk.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Medium",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-07",
+      "correctAnswer": "Habakkuk 2:4"
+    },
+    {
+      "prompt": "Which theme is especially connected with Habakkuk?",
+      "options": [
+        "Faith and Prophecy",
+        "Ancient trade routes",
+        "Roman military life",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Habakkuk includes faith and prophecy.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Hard",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-08",
+      "correctAnswer": "Faith and Prophecy"
+    },
+    {
+      "prompt": "Which statement about Habakkuk is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has 3 chapters",
+        "It has no chapters"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Habakkuk contains 3 chapters.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Hard",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-09",
+      "correctAnswer": "It has 3 chapters"
+    },
+    {
+      "prompt": "Which book is Habakkuk?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habakkuk is the canonical book identified by this study set.",
+      "reference": "Habakkuk 2:4",
+      "difficulty": "Hard",
+      "category": "Faith and Prophecy",
+      "testament": "Old Testament",
+      "id": "BQ-035-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

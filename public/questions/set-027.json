@@ -1,0 +1,176 @@
+{
+  "setId": 27,
+  "title": "Set 027",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Daniel?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Daniel contains 12 chapters.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-01",
+      "correctAnswer": "12"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Daniel?",
+      "options": [
+        "David",
+        "Joshua",
+        "Daniel",
+        "Moses"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daniel is a principal figure or subject associated with Daniel.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-02",
+      "correctAnswer": "Daniel"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Daniel?",
+      "options": [
+        "The wall of Jericho fell",
+        "The city of Corinth was founded",
+        "A famine began in Egypt",
+        "Daniel remained faithful in Babylon and received visions"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of Daniel is daniel remained faithful in babylon and received visions.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Easy",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-03",
+      "correctAnswer": "Daniel remained faithful in Babylon and received visions"
+    },
+    {
+      "prompt": "Which place is especially associated with Daniel?",
+      "options": [
+        "Rome",
+        "Jerusalem",
+        "Babylon",
+        "Patmos"
+      ],
+      "correctIndex": 2,
+      "explanation": "Babylon is a significant setting or destination associated with Daniel.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-04",
+      "correctAnswer": "Babylon"
+    },
+    {
+      "prompt": "To which testament does Daniel belong?",
+      "options": [
+        "New Testament",
+        "Neither testament",
+        "Apocrypha",
+        "Old Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daniel is in the Old Testament.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Daniel?",
+      "options": [
+        "Pauline Epistle",
+        "Apocalyptic",
+        "Wisdom",
+        "Major Prophet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daniel is classified as major prophet literature within Scripture.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-06",
+      "correctAnswer": "Major Prophet"
+    },
+    {
+      "prompt": "Which KJV reference is found in Daniel?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "Daniel 6:10",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daniel 6:10 is a KJV verse from Daniel.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Medium",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-07",
+      "correctAnswer": "Daniel 6:10"
+    },
+    {
+      "prompt": "Which theme is especially connected with Daniel?",
+      "options": [
+        "Astronomical calculations",
+        "Prophecy and Faithfulness",
+        "Foreign conquest only",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of Daniel includes prophecy and faithfulness.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-08",
+      "correctAnswer": "Prophecy and Faithfulness"
+    },
+    {
+      "prompt": "Which statement about Daniel is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It contains only one verse",
+        "It has 12 chapters",
+        "It has no chapters"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Daniel contains 12 chapters.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-09",
+      "correctAnswer": "It has 12 chapters"
+    },
+    {
+      "prompt": "Which book is Daniel?",
+      "options": [
+        "A lost gospel",
+        "The book named in the question",
+        "A modern commentary",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daniel is the canonical book identified by this study set.",
+      "reference": "Daniel 6:10",
+      "difficulty": "Hard",
+      "category": "Prophecy and Faithfulness",
+      "testament": "Old Testament",
+      "id": "BQ-027-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

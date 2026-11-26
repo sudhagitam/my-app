@@ -1,0 +1,176 @@
+{
+  "setId": 67,
+  "title": "Set 067",
+  "questions": [
+    {
+      "id": "BQ-067-01",
+      "prompt": "Who was created in the image of God?",
+      "options": [
+        "Esau and Jacob",
+        "Cain and Abel",
+        "Adam and Eve",
+        "Moses and Aaron"
+      ],
+      "correctIndex": 2,
+      "explanation": "Genesis 1:27 records humanity being created in God's image.",
+      "reference": "Genesis 1:27",
+      "difficulty": "Easy",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Adam and Eve"
+    },
+    {
+      "id": "BQ-067-02",
+      "prompt": "Which tree were Adam and Eve forbidden to eat from?",
+      "options": [
+        "The olive tree",
+        "The tree of the knowledge of good and evil",
+        "The tree of life",
+        "The fig tree"
+      ],
+      "correctIndex": 1,
+      "explanation": "God forbade eating from the tree of the knowledge of good and evil.",
+      "reference": "Genesis 2:17",
+      "difficulty": "Easy",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "The tree of the knowledge of good and evil"
+    },
+    {
+      "id": "BQ-067-03",
+      "prompt": "Who built the ark?",
+      "options": [
+        "Abraham",
+        "Joseph",
+        "Samuel",
+        "Noah"
+      ],
+      "correctIndex": 3,
+      "explanation": "God instructed Noah to build the ark.",
+      "reference": "Genesis 6:14",
+      "difficulty": "Easy",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Noah"
+    },
+    {
+      "id": "BQ-067-04",
+      "prompt": "What covenant sign did God give Noah?",
+      "options": [
+        "A pillar of fire",
+        "A stone tablet",
+        "A rainbow",
+        "A brass serpent"
+      ],
+      "correctIndex": 2,
+      "explanation": "God set the rainbow in the cloud as a covenant sign.",
+      "reference": "Genesis 9:13",
+      "difficulty": "Medium",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "A rainbow"
+    },
+    {
+      "id": "BQ-067-05",
+      "prompt": "Who was Abram's wife?",
+      "options": [
+        "Rachel",
+        "Rebekah",
+        "Sarai",
+        "Leah"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sarai was Abram's wife and later was called Sarah.",
+      "reference": "Genesis 17:15",
+      "difficulty": "Medium",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Sarai"
+    },
+    {
+      "id": "BQ-067-06",
+      "prompt": "Which son of Abraham was born to Hagar?",
+      "options": [
+        "Jacob",
+        "Isaac",
+        "Ishmael",
+        "Joseph"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hagar bore Ishmael to Abram.",
+      "reference": "Genesis 16:15",
+      "difficulty": "Medium",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Ishmael"
+    },
+    {
+      "id": "BQ-067-07",
+      "prompt": "Who wrestled with Jacob at Peniel?",
+      "options": [
+        "A man representing God",
+        "Joseph",
+        "Esau",
+        "Pharaoh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jacob wrestled with a man at Peniel until daybreak.",
+      "reference": "Genesis 32:24",
+      "difficulty": "Medium",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "A man representing God"
+    },
+    {
+      "id": "BQ-067-08",
+      "prompt": "How did Joseph come to Egypt?",
+      "options": [
+        "His brothers sold him as a slave",
+        "Pharaoh adopted him as a child",
+        "Moses took him there",
+        "He sailed there voluntarily"
+      ],
+      "correctIndex": 0,
+      "explanation": "Joseph's brothers sold him to traders on the way to Egypt.",
+      "reference": "Genesis 37:28",
+      "difficulty": "Hard",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "His brothers sold him as a slave"
+    },
+    {
+      "id": "BQ-067-09",
+      "prompt": "Who interpreted Pharaoh's dreams?",
+      "options": [
+        "Joshua",
+        "Aaron",
+        "Joseph",
+        "Daniel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joseph interpreted Pharaoh's dreams by God's help.",
+      "reference": "Genesis 41:15",
+      "difficulty": "Hard",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Joseph"
+    },
+    {
+      "id": "BQ-067-10",
+      "prompt": "Which brother was sent to Joseph with Benjamin?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Simeon",
+        "Reuben"
+      ],
+      "correctIndex": 3,
+      "explanation": "Judah addressed Joseph about bringing Benjamin.",
+      "reference": "Genesis 43:6",
+      "difficulty": "Hard",
+      "category": "Creation and the Patriarchs",
+      "testament": "Both",
+      "correctAnswer": "Reuben"
+    }
+  ]
+}

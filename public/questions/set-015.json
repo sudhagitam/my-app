@@ -1,0 +1,176 @@
+{
+  "setId": 15,
+  "title": "Set 015",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Ezra?",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Ezra contains 10 chapters.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Easy",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-01",
+      "correctAnswer": "10"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Ezra?",
+      "options": [
+        "Moses",
+        "Ezra",
+        "Paul",
+        "Solomon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ezra is a principal figure or subject associated with Ezra.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Easy",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-02",
+      "correctAnswer": "Ezra"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Ezra?",
+      "options": [
+        "Exiles returned and the temple was rebuilt",
+        "A famine began in Egypt",
+        "Noah built an ark",
+        "The wall of Jericho fell"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of Ezra is exiles returned and the temple was rebuilt.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Easy",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-03",
+      "correctAnswer": "Exiles returned and the temple was rebuilt"
+    },
+    {
+      "prompt": "Which place is especially associated with Ezra?",
+      "options": [
+        "Patmos",
+        "Corinth",
+        "Jerusalem",
+        "Babylon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jerusalem is a significant setting or destination associated with Ezra.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Medium",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-04",
+      "correctAnswer": "Jerusalem"
+    },
+    {
+      "prompt": "To which testament does Ezra belong?",
+      "options": [
+        "Neither testament",
+        "Old Testament",
+        "New Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ezra is in the Old Testament.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Medium",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Ezra?",
+      "options": [
+        "Gospel",
+        "Major Prophet",
+        "Pentateuch",
+        "Historical"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ezra is classified as historical literature within Scripture.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Medium",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-06",
+      "correctAnswer": "Historical"
+    },
+    {
+      "prompt": "Which KJV reference is found in Ezra?",
+      "options": [
+        "John 11:35",
+        "Psalm 23:1",
+        "Romans 8:28",
+        "Ezra 7:10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ezra 7:10 is a KJV verse from Ezra.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Medium",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-07",
+      "correctAnswer": "Ezra 7:10"
+    },
+    {
+      "prompt": "Which theme is especially connected with Ezra?",
+      "options": [
+        "Foreign conquest only",
+        "Return and Restoration",
+        "Astronomical calculations",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 1,
+      "explanation": "The central theme of Ezra includes return and restoration.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Hard",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-08",
+      "correctAnswer": "Return and Restoration"
+    },
+    {
+      "prompt": "Which statement about Ezra is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has 10 chapters",
+        "It was written after Revelation",
+        "It has no chapters"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Ezra contains 10 chapters.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Hard",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-09",
+      "correctAnswer": "It has 10 chapters"
+    },
+    {
+      "prompt": "Which book is Ezra?",
+      "options": [
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ezra is the canonical book identified by this study set.",
+      "reference": "Ezra 7:10",
+      "difficulty": "Hard",
+      "category": "Return and Restoration",
+      "testament": "Old Testament",
+      "id": "BQ-015-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

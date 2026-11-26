@@ -1,0 +1,176 @@
+{
+  "setId": 74,
+  "title": "Set 074",
+  "questions": [
+    {
+      "id": "BQ-074-01",
+      "prompt": "What is the fruit of the Spirit beginning with love?",
+      "options": [
+        "Power",
+        "Love",
+        "Fear",
+        "Wealth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Galatians lists love as the first fruit of the Spirit.",
+      "reference": "Galatians 5:22",
+      "difficulty": "Easy",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Love"
+    },
+    {
+      "id": "BQ-074-02",
+      "prompt": "What should Christians put on according to Ephesians?",
+      "options": [
+        "The armor of God",
+        "A Roman uniform",
+        "A king's crown",
+        "Priestly gold"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paul exhorted believers to put on the whole armor of God.",
+      "reference": "Ephesians 6:11",
+      "difficulty": "Easy",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "The armor of God"
+    },
+    {
+      "id": "BQ-074-03",
+      "prompt": "What is the greatest of faith, hope, and love?",
+      "options": [
+        "Faith",
+        "Love",
+        "Hope",
+        "Patience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul declared love to be the greatest.",
+      "reference": "1 Corinthians 13:13",
+      "difficulty": "Easy",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Love"
+    },
+    {
+      "id": "BQ-074-04",
+      "prompt": "What did Paul call the body of believers?",
+      "options": [
+        "The royal guard",
+        "The Roman assembly",
+        "The body of Christ",
+        "The temple of Caesar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Believers together are described as the body of Christ.",
+      "reference": "1 Corinthians 12:27",
+      "difficulty": "Medium",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "The body of Christ"
+    },
+    {
+      "id": "BQ-074-05",
+      "prompt": "What should Christians do to enemies?",
+      "options": [
+        "Ignore them",
+        "Bless them",
+        "Fear them",
+        "Curse them"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul taught believers to bless those who persecute.",
+      "reference": "Romans 12:14",
+      "difficulty": "Medium",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Bless them"
+    },
+    {
+      "id": "BQ-074-06",
+      "prompt": "What is the fruit of justified living?",
+      "options": [
+        "Military victory",
+        "Peace with God",
+        "Worldly riches",
+        "Political power"
+      ],
+      "correctIndex": 1,
+      "explanation": "Believers have peace with God through Jesus Christ.",
+      "reference": "Romans 5:1",
+      "difficulty": "Medium",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Peace with God"
+    },
+    {
+      "id": "BQ-074-07",
+      "prompt": "What is the word of God described as?",
+      "options": [
+        "A royal scepter",
+        "A silver trumpet",
+        "A golden lamp",
+        "The sword of the Spirit"
+      ],
+      "correctIndex": 3,
+      "explanation": "The word of God is the sword of the Spirit.",
+      "reference": "Ephesians 6:17",
+      "difficulty": "Medium",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "The sword of the Spirit"
+    },
+    {
+      "id": "BQ-074-08",
+      "prompt": "What should believers not be anxious about?",
+      "options": [
+        "Only work",
+        "Only taxes",
+        "Only enemies",
+        "Anything"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paul encouraged believers to be anxious for nothing.",
+      "reference": "Philippians 4:6",
+      "difficulty": "Hard",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Anything"
+    },
+    {
+      "id": "BQ-074-09",
+      "prompt": "What did Paul say happened to old things in Christ?",
+      "options": [
+        "They passed away",
+        "They became eternal",
+        "They were hidden",
+        "They gained value"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paul said old things pass away in a new creation in Christ.",
+      "reference": "2 Corinthians 5:17",
+      "difficulty": "Hard",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "They passed away"
+    },
+    {
+      "id": "BQ-074-10",
+      "prompt": "What should believers do for one another?",
+      "options": [
+        "Hide every weakness",
+        "Avoid fellowship",
+        "Bear one another's burdens",
+        "Compete for honor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Paul instructed believers to bear one another's burdens.",
+      "reference": "Galatians 6:2",
+      "difficulty": "Hard",
+      "category": "Christian Character",
+      "testament": "Both",
+      "correctAnswer": "Bear one another's burdens"
+    }
+  ]
+}

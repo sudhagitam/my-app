@@ -1,0 +1,176 @@
+{
+  "setId": 70,
+  "title": "Set 070",
+  "questions": [
+    {
+      "id": "BQ-070-01",
+      "prompt": "Which son left his inheritance and later returned?",
+      "options": [
+        "The rich fool",
+        "The good Samaritan",
+        "The prodigal son",
+        "The wise builder"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus taught of a son who repented and returned to his father.",
+      "reference": "Luke 15:11",
+      "difficulty": "Easy",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "The prodigal son"
+    },
+    {
+      "id": "BQ-070-02",
+      "prompt": "Who helped a wounded traveler in Jesus' parable?",
+      "options": [
+        "A Samaritan",
+        "A Levite",
+        "A Roman soldier",
+        "A priest"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Samaritan showed mercy to the wounded traveler.",
+      "reference": "Luke 10:33",
+      "difficulty": "Easy",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "A Samaritan"
+    },
+    {
+      "id": "BQ-070-03",
+      "prompt": "Which seed grew in Jesus' parable of the sower?",
+      "options": [
+        "Every seed rejected it",
+        "The seed under rocks only",
+        "The seed among thorns only",
+        "The seed sown in good ground"
+      ],
+      "correctIndex": 3,
+      "explanation": "Seed on good ground brought forth much fruit.",
+      "reference": "Mark 4:8",
+      "difficulty": "Easy",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "The seed sown in good ground"
+    },
+    {
+      "id": "BQ-070-04",
+      "prompt": "What did the talents represent in the parable?",
+      "options": [
+        "A Roman coin collection",
+        "Resources entrusted to servants",
+        "Temple clothing",
+        "A harvest tax"
+      ],
+      "correctIndex": 1,
+      "explanation": "The master entrusted talents to his servants according to ability.",
+      "reference": "Matthew 25:14",
+      "difficulty": "Medium",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "Resources entrusted to servants"
+    },
+    {
+      "id": "BQ-070-05",
+      "prompt": "Who prayed humbly in the temple?",
+      "options": [
+        "The Pharisee",
+        "A Roman centurion",
+        "The tax collector",
+        "A rich ruler"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tax collector prayed humbly for mercy.",
+      "reference": "Luke 18:13",
+      "difficulty": "Medium",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "The tax collector"
+    },
+    {
+      "id": "BQ-070-06",
+      "prompt": "What did the lost sheep illustrate?",
+      "options": [
+        "Kings seek treasure",
+        "Merchants seek gold",
+        "God seeks the lost",
+        "Workers seek wages"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus described a shepherd seeking one lost sheep.",
+      "reference": "Luke 15:4",
+      "difficulty": "Medium",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "God seeks the lost"
+    },
+    {
+      "id": "BQ-070-07",
+      "prompt": "Who knocked for help at midnight?",
+      "options": [
+        "A neighbor",
+        "A priest",
+        "A soldier",
+        "A judge"
+      ],
+      "correctIndex": 0,
+      "explanation": "A man asked a friend for bread at midnight in Jesus' teaching.",
+      "reference": "Luke 11:5",
+      "difficulty": "Medium",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "A neighbor"
+    },
+    {
+      "id": "BQ-070-08",
+      "prompt": "What did the foolish virgins lack?",
+      "options": [
+        "A lampstand",
+        "A map",
+        "A wedding garment",
+        "Enough oil"
+      ],
+      "correctIndex": 3,
+      "explanation": "The foolish virgins took lamps but brought no extra oil.",
+      "reference": "Matthew 25:3",
+      "difficulty": "Hard",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "Enough oil"
+    },
+    {
+      "id": "BQ-070-09",
+      "prompt": "What did the wise man build his house upon?",
+      "options": [
+        "A mountain peak",
+        "Sand",
+        "Wood",
+        "A rock"
+      ],
+      "correctIndex": 3,
+      "explanation": "The wise builder laid his house on a rock.",
+      "reference": "Matthew 7:24",
+      "difficulty": "Hard",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "A rock"
+    },
+    {
+      "id": "BQ-070-10",
+      "prompt": "Which worker was paid the same at the eleventh hour?",
+      "options": [
+        "A builder's apprentice",
+        "A worker in the vineyard",
+        "A tax collector",
+        "A fisherman"
+      ],
+      "correctIndex": 1,
+      "explanation": "The vineyard owner paid the last-hired workers the same denarius.",
+      "reference": "Matthew 20:9",
+      "difficulty": "Hard",
+      "category": "Jesus' Parables",
+      "testament": "Both",
+      "correctAnswer": "A worker in the vineyard"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "setId": 61,
+  "title": "Set 061",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 2 Peter?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 2 Peter contains 3 chapters.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Easy",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-01",
+      "correctAnswer": "3"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 2 Peter?",
+      "options": [
+        "Peter",
+        "Daniel",
+        "Joshua",
+        "David"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peter is a principal figure or subject associated with 2 Peter.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Easy",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-02",
+      "correctAnswer": "Peter"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 2 Peter?",
+      "options": [
+        "Noah built an ark",
+        "Peter warned against false teachers and affirmed Christ's return",
+        "A famine began in Egypt",
+        "The city of Corinth was founded"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of 2 Peter is peter warned against false teachers and affirmed christ's return.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Easy",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-03",
+      "correctAnswer": "Peter warned against false teachers and affirmed Christ's return"
+    },
+    {
+      "prompt": "Which place is especially associated with 2 Peter?",
+      "options": [
+        "Jerusalem",
+        "Egypt",
+        "Corinth",
+        "Rome"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rome is a significant setting or destination associated with 2 Peter.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Medium",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-04",
+      "correctAnswer": "Rome"
+    },
+    {
+      "prompt": "To which testament does 2 Peter belong?",
+      "options": [
+        "Apocrypha",
+        "Neither testament",
+        "New Testament",
+        "Old Testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Peter is in the New Testament.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Medium",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 2 Peter?",
+      "options": [
+        "General Epistle",
+        "Pentateuch",
+        "Gospel",
+        "Wisdom"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 Peter is classified as general epistle literature within Scripture.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Medium",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-06",
+      "correctAnswer": "General Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 2 Peter?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "2 Peter 3:9",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Peter 3:9 is a KJV verse from 2 Peter.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Medium",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-07",
+      "correctAnswer": "2 Peter 3:9"
+    },
+    {
+      "prompt": "Which theme is especially connected with 2 Peter?",
+      "options": [
+        "Foreign conquest only",
+        "Ancient trade routes",
+        "Truth and Warning",
+        "Astronomical calculations"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of 2 Peter includes truth and warning.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Hard",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-08",
+      "correctAnswer": "Truth and Warning"
+    },
+    {
+      "prompt": "Which statement about 2 Peter is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has no chapters",
+        "It has 3 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of 2 Peter contains 3 chapters.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Hard",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-09",
+      "correctAnswer": "It has 3 chapters"
+    },
+    {
+      "prompt": "Which book is 2 Peter?",
+      "options": [
+        "An encyclopedia entry",
+        "A modern commentary",
+        "The book named in the question",
+        "A lost gospel"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 Peter is the canonical book identified by this study set.",
+      "reference": "2 Peter 3:9",
+      "difficulty": "Hard",
+      "category": "Truth and Warning",
+      "testament": "New Testament",
+      "id": "BQ-061-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

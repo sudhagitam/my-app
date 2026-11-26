@@ -1,0 +1,176 @@
+{
+  "setId": 69,
+  "title": "Set 069",
+  "questions": [
+    {
+      "id": "BQ-069-01",
+      "prompt": "Jesus turned water into wine at which feast?",
+      "options": [
+        "A Passover in Jerusalem",
+        "A harvest in Samaria",
+        "A wedding in Cana",
+        "A banquet in Rome"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first recorded sign in John occurred at a wedding in Cana.",
+      "reference": "John 2:1",
+      "difficulty": "Easy",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "A wedding in Cana"
+    },
+    {
+      "id": "BQ-069-02",
+      "prompt": "Who walked on water with Jesus briefly?",
+      "options": [
+        "Peter",
+        "John",
+        "James",
+        "Andrew"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peter walked toward Jesus on the water before sinking.",
+      "reference": "Matthew 14:29",
+      "difficulty": "Easy",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Peter"
+    },
+    {
+      "id": "BQ-069-03",
+      "prompt": "Which man was healed at Bethesda?",
+      "options": [
+        "A centurion's servant",
+        "A tax collector",
+        "A blind priest",
+        "A man who had been infirm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus healed a man who had been infirm for thirty-eight years.",
+      "reference": "John 5:5",
+      "difficulty": "Easy",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "A man who had been infirm"
+    },
+    {
+      "id": "BQ-069-04",
+      "prompt": "What did Jesus feed with five loaves and two fish?",
+      "options": [
+        "Seven thousand",
+        "Five thousand",
+        "One hundred",
+        "Twelve hundred"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus fed a multitude with five barley loaves and two small fishes.",
+      "reference": "John 6:10",
+      "difficulty": "Medium",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Five thousand"
+    },
+    {
+      "id": "BQ-069-05",
+      "prompt": "Whom did Jesus raise from Bethany after four days?",
+      "options": [
+        "Tabitha",
+        "The widow's son",
+        "Jairus's daughter",
+        "Lazarus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lazarus had been in the tomb four days when Jesus raised him.",
+      "reference": "John 11:17",
+      "difficulty": "Medium",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Lazarus"
+    },
+    {
+      "id": "BQ-069-06",
+      "prompt": "Which blind man cried to Jesus as He entered Jericho?",
+      "options": [
+        "Nathaniel",
+        "Bartimaeus",
+        "Nicodemus",
+        "Lazarus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bartimaeus cried for mercy and received sight.",
+      "reference": "Mark 10:46",
+      "difficulty": "Medium",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Bartimaeus"
+    },
+    {
+      "id": "BQ-069-07",
+      "prompt": "What happened at Jesus' word to the storm?",
+      "options": [
+        "It moved inland",
+        "It became calm",
+        "It became hail",
+        "It became hotter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus rebuked the wind and sea, and there was a great calm.",
+      "reference": "Mark 4:39",
+      "difficulty": "Medium",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "It became calm"
+    },
+    {
+      "id": "BQ-069-08",
+      "prompt": "Which young girl did Jesus raise in Capernaum?",
+      "options": [
+        "Mary Magdalene",
+        "Dorcas",
+        "Jairus's daughter",
+        "Sarah"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jesus took Jairus's daughter by the hand and called her to arise.",
+      "reference": "Mark 5:41",
+      "difficulty": "Hard",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Jairus's daughter"
+    },
+    {
+      "id": "BQ-069-09",
+      "prompt": "How many demons did Jesus cast into swine at Gadara?",
+      "options": [
+        "Legion",
+        "Seven",
+        "Five",
+        "Twelve"
+      ],
+      "correctIndex": 0,
+      "explanation": "The man named the multitude of demons Legion.",
+      "reference": "Mark 5:9",
+      "difficulty": "Hard",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Legion"
+    },
+    {
+      "id": "BQ-069-10",
+      "prompt": "What did Jesus use to heal the man born blind?",
+      "options": [
+        "Wine and bread",
+        "Water and salt",
+        "Oil and wool",
+        "Clay and washing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jesus made clay, placed it on the man's eyes, and told him to wash.",
+      "reference": "John 9:6",
+      "difficulty": "Hard",
+      "category": "Jesus' Miracles",
+      "testament": "Both",
+      "correctAnswer": "Clay and washing"
+    }
+  ]
+}

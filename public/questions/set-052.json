@@ -1,0 +1,176 @@
+{
+  "setId": 52,
+  "title": "Set 052",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of 1 Thessalonians?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of 1 Thessalonians contains 5 chapters.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Easy",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-01",
+      "correctAnswer": "5"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with 1 Thessalonians?",
+      "options": [
+        "Solomon",
+        "David",
+        "Peter",
+        "Paul"
+      ],
+      "correctIndex": 3,
+      "explanation": "Paul is a principal figure or subject associated with 1 Thessalonians.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Easy",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-02",
+      "correctAnswer": "Paul"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of 1 Thessalonians?",
+      "options": [
+        "Paul encouraged believers about faith and Christ's return",
+        "A census was taken in Rome",
+        "A famine began in Egypt",
+        "Noah built an ark"
+      ],
+      "correctIndex": 0,
+      "explanation": "A major focus of 1 Thessalonians is paul encouraged believers about faith and christ's return.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Easy",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-03",
+      "correctAnswer": "Paul encouraged believers about faith and Christ's return"
+    },
+    {
+      "prompt": "Which place is especially associated with 1 Thessalonians?",
+      "options": [
+        "Thessalonica",
+        "Egypt",
+        "Patmos",
+        "Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thessalonica is a significant setting or destination associated with 1 Thessalonians.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Medium",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-04",
+      "correctAnswer": "Thessalonica"
+    },
+    {
+      "prompt": "To which testament does 1 Thessalonians belong?",
+      "options": [
+        "Old Testament",
+        "Neither testament",
+        "New Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Thessalonians is in the New Testament.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Medium",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is 1 Thessalonians?",
+      "options": [
+        "Pentateuch",
+        "Gospel",
+        "Wisdom",
+        "Pauline Epistle"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 Thessalonians is classified as pauline epistle literature within Scripture.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Medium",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-06",
+      "correctAnswer": "Pauline Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in 1 Thessalonians?",
+      "options": [
+        "Psalm 23:1",
+        "John 11:35",
+        "1 Thessalonians 5:16",
+        "Romans 8:28"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 Thessalonians 5:16 is a KJV verse from 1 Thessalonians.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Medium",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-07",
+      "correctAnswer": "1 Thessalonians 5:16"
+    },
+    {
+      "prompt": "Which theme is especially connected with 1 Thessalonians?",
+      "options": [
+        "Astronomical calculations",
+        "Ancient trade routes",
+        "Hope and Christian Life",
+        "Roman military life"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of 1 Thessalonians includes hope and christian life.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Hard",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-08",
+      "correctAnswer": "Hope and Christian Life"
+    },
+    {
+      "prompt": "Which statement about 1 Thessalonians is accurate?",
+      "options": [
+        "It was written after Revelation",
+        "It has no chapters",
+        "It contains only one verse",
+        "It has 5 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of 1 Thessalonians contains 5 chapters.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Hard",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-09",
+      "correctAnswer": "It has 5 chapters"
+    },
+    {
+      "prompt": "Which book is 1 Thessalonians?",
+      "options": [
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A modern commentary",
+        "A lost gospel"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 Thessalonians is the canonical book identified by this study set.",
+      "reference": "1 Thessalonians 5:16",
+      "difficulty": "Hard",
+      "category": "Hope and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-052-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "setId": 56,
+  "title": "Set 056",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Titus?",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Titus contains 3 chapters.",
+      "reference": "Titus 2:11",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-01",
+      "correctAnswer": "3"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Titus?",
+      "options": [
+        "Moses",
+        "Paul / Titus",
+        "Peter",
+        "David"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paul / Titus is a principal figure or subject associated with Titus.",
+      "reference": "Titus 2:11",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-02",
+      "correctAnswer": "Paul / Titus"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Titus?",
+      "options": [
+        "The wall of Jericho fell",
+        "The city of Corinth was founded",
+        "Paul instructed Titus to establish faithful churches",
+        "A census was taken in Rome"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of Titus is paul instructed titus to establish faithful churches.",
+      "reference": "Titus 2:11",
+      "difficulty": "Easy",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-03",
+      "correctAnswer": "Paul instructed Titus to establish faithful churches"
+    },
+    {
+      "prompt": "Which place is especially associated with Titus?",
+      "options": [
+        "Jerusalem",
+        "Egypt",
+        "Crete",
+        "Corinth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Crete is a significant setting or destination associated with Titus.",
+      "reference": "Titus 2:11",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-04",
+      "correctAnswer": "Crete"
+    },
+    {
+      "prompt": "To which testament does Titus belong?",
+      "options": [
+        "Neither testament",
+        "Old Testament",
+        "New Testament",
+        "Apocrypha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Titus is in the New Testament.",
+      "reference": "Titus 2:11",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Titus?",
+      "options": [
+        "Pastoral Epistle",
+        "Major Prophet",
+        "Pentateuch",
+        "Gospel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titus is classified as pastoral epistle literature within Scripture.",
+      "reference": "Titus 2:11",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-06",
+      "correctAnswer": "Pastoral Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in Titus?",
+      "options": [
+        "Psalm 23:1",
+        "Titus 2:11",
+        "Romans 8:28",
+        "John 11:35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Titus 2:11 is a KJV verse from Titus.",
+      "reference": "Titus 2:11",
+      "difficulty": "Medium",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-07",
+      "correctAnswer": "Titus 2:11"
+    },
+    {
+      "prompt": "Which theme is especially connected with Titus?",
+      "options": [
+        "Astronomical calculations",
+        "Roman military life",
+        "Ancient trade routes",
+        "Church Leadership"
+      ],
+      "correctIndex": 3,
+      "explanation": "The central theme of Titus includes church leadership.",
+      "reference": "Titus 2:11",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-08",
+      "correctAnswer": "Church Leadership"
+    },
+    {
+      "prompt": "Which statement about Titus is accurate?",
+      "options": [
+        "It has 3 chapters",
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has no chapters"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Titus contains 3 chapters.",
+      "reference": "Titus 2:11",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-09",
+      "correctAnswer": "It has 3 chapters"
+    },
+    {
+      "prompt": "Which book is Titus?",
+      "options": [
+        "The book named in the question",
+        "A modern commentary",
+        "A lost gospel",
+        "An encyclopedia entry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titus is the canonical book identified by this study set.",
+      "reference": "Titus 2:11",
+      "difficulty": "Hard",
+      "category": "Church Leadership",
+      "testament": "New Testament",
+      "id": "BQ-056-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

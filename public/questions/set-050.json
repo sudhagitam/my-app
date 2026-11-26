@@ -1,0 +1,176 @@
+{
+  "setId": 50,
+  "title": "Set 050",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Philippians?",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Philippians contains 4 chapters.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Easy",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-01",
+      "correctAnswer": "4"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Philippians?",
+      "options": [
+        "Paul",
+        "David",
+        "Joshua",
+        "Moses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paul is a principal figure or subject associated with Philippians.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Easy",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-02",
+      "correctAnswer": "Paul"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Philippians?",
+      "options": [
+        "A famine began in Egypt",
+        "Paul encouraged joy and humility while in prison",
+        "The wall of Jericho fell",
+        "A census was taken in Rome"
+      ],
+      "correctIndex": 1,
+      "explanation": "A major focus of Philippians is paul encouraged joy and humility while in prison.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Easy",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-03",
+      "correctAnswer": "Paul encouraged joy and humility while in prison"
+    },
+    {
+      "prompt": "Which place is especially associated with Philippians?",
+      "options": [
+        "Egypt",
+        "Corinth",
+        "Philippi",
+        "Jerusalem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Philippi is a significant setting or destination associated with Philippians.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Medium",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-04",
+      "correctAnswer": "Philippi"
+    },
+    {
+      "prompt": "To which testament does Philippians belong?",
+      "options": [
+        "Old Testament",
+        "Neither testament",
+        "Apocrypha",
+        "New Testament"
+      ],
+      "correctIndex": 3,
+      "explanation": "Philippians is in the New Testament.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Medium",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Philippians?",
+      "options": [
+        "Gospel",
+        "Pentateuch",
+        "Wisdom",
+        "Pauline Epistle"
+      ],
+      "correctIndex": 3,
+      "explanation": "Philippians is classified as pauline epistle literature within Scripture.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Medium",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-06",
+      "correctAnswer": "Pauline Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in Philippians?",
+      "options": [
+        "Philippians 4:13",
+        "Romans 8:28",
+        "Psalm 23:1",
+        "John 11:35"
+      ],
+      "correctIndex": 0,
+      "explanation": "Philippians 4:13 is a KJV verse from Philippians.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Medium",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-07",
+      "correctAnswer": "Philippians 4:13"
+    },
+    {
+      "prompt": "Which theme is especially connected with Philippians?",
+      "options": [
+        "Joy and Christian Life",
+        "Roman military life",
+        "Astronomical calculations",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Philippians includes joy and christian life.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Hard",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-08",
+      "correctAnswer": "Joy and Christian Life"
+    },
+    {
+      "prompt": "Which statement about Philippians is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It was written after Revelation",
+        "It has no chapters",
+        "It has 4 chapters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book of Philippians contains 4 chapters.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Hard",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-09",
+      "correctAnswer": "It has 4 chapters"
+    },
+    {
+      "prompt": "Which book is Philippians?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Philippians is the canonical book identified by this study set.",
+      "reference": "Philippians 4:13",
+      "difficulty": "Hard",
+      "category": "Joy and Christian Life",
+      "testament": "New Testament",
+      "id": "BQ-050-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

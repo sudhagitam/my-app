@@ -1,0 +1,176 @@
+{
+  "setId": 6,
+  "title": "Set 006",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Joshua?",
+      "options": [
+        "24",
+        "26",
+        "25",
+        "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Joshua contains 24 chapters.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Easy",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-01",
+      "correctAnswer": "24"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Joshua?",
+      "options": [
+        "Joshua",
+        "Peter",
+        "Paul",
+        "David"
+      ],
+      "correctIndex": 0,
+      "explanation": "Joshua is a principal figure or subject associated with Joshua.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Easy",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-02",
+      "correctAnswer": "Joshua"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Joshua?",
+      "options": [
+        "The city of Corinth was founded",
+        "A census was taken in Rome",
+        "Israel crossed the Jordan and entered Canaan",
+        "Noah built an ark"
+      ],
+      "correctIndex": 2,
+      "explanation": "A major focus of Joshua is israel crossed the jordan and entered canaan.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Easy",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-03",
+      "correctAnswer": "Israel crossed the Jordan and entered Canaan"
+    },
+    {
+      "prompt": "Which place is especially associated with Joshua?",
+      "options": [
+        "Patmos",
+        "Jordan / Jericho",
+        "Jerusalem",
+        "Egypt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jordan / Jericho is a significant setting or destination associated with Joshua.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Medium",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-04",
+      "correctAnswer": "Jordan / Jericho"
+    },
+    {
+      "prompt": "To which testament does Joshua belong?",
+      "options": [
+        "Neither testament",
+        "Apocrypha",
+        "Old Testament",
+        "New Testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joshua is in the Old Testament.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Medium",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Joshua?",
+      "options": [
+        "Pentateuch",
+        "Wisdom",
+        "Historical",
+        "Major Prophet"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joshua is classified as historical literature within Scripture.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Medium",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-06",
+      "correctAnswer": "Historical"
+    },
+    {
+      "prompt": "Which KJV reference is found in Joshua?",
+      "options": [
+        "Romans 8:28",
+        "Joshua 1:9",
+        "John 11:35",
+        "Psalm 23:1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Joshua 1:9 is a KJV verse from Joshua.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Medium",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-07",
+      "correctAnswer": "Joshua 1:9"
+    },
+    {
+      "prompt": "Which theme is especially connected with Joshua?",
+      "options": [
+        "Roman military life",
+        "Astronomical calculations",
+        "Conquest and Leadership",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central theme of Joshua includes conquest and leadership.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Hard",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-08",
+      "correctAnswer": "Conquest and Leadership"
+    },
+    {
+      "prompt": "Which statement about Joshua is accurate?",
+      "options": [
+        "It has no chapters",
+        "It was written after Revelation",
+        "It has 24 chapters",
+        "It contains only one verse"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Joshua contains 24 chapters.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Hard",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-09",
+      "correctAnswer": "It has 24 chapters"
+    },
+    {
+      "prompt": "Which book is Joshua?",
+      "options": [
+        "The book named in the question",
+        "A lost gospel",
+        "An encyclopedia entry",
+        "A modern commentary"
+      ],
+      "correctIndex": 0,
+      "explanation": "Joshua is the canonical book identified by this study set.",
+      "reference": "Joshua 1:9",
+      "difficulty": "Hard",
+      "category": "Conquest and Leadership",
+      "testament": "Old Testament",
+      "id": "BQ-006-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

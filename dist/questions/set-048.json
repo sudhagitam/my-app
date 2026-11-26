@@ -1,0 +1,176 @@
+{
+  "setId": 48,
+  "title": "Set 048",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Galatians?",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Galatians contains 6 chapters.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Easy",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-01",
+      "correctAnswer": "6"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Galatians?",
+      "options": [
+        "Paul",
+        "Solomon",
+        "Joshua",
+        "Peter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paul is a principal figure or subject associated with Galatians.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Easy",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-02",
+      "correctAnswer": "Paul"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Galatians?",
+      "options": [
+        "Noah built an ark",
+        "A census was taken in Rome",
+        "The wall of Jericho fell",
+        "Paul defended salvation by faith apart from works"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of Galatians is paul defended salvation by faith apart from works.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Easy",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-03",
+      "correctAnswer": "Paul defended salvation by faith apart from works"
+    },
+    {
+      "prompt": "Which place is especially associated with Galatians?",
+      "options": [
+        "Rome",
+        "Galatia",
+        "Patmos",
+        "Babylon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Galatia is a significant setting or destination associated with Galatians.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Medium",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-04",
+      "correctAnswer": "Galatia"
+    },
+    {
+      "prompt": "To which testament does Galatians belong?",
+      "options": [
+        "New Testament",
+        "Neither testament",
+        "Apocrypha",
+        "Old Testament"
+      ],
+      "correctIndex": 0,
+      "explanation": "Galatians is in the New Testament.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Medium",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-05",
+      "correctAnswer": "New Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Galatians?",
+      "options": [
+        "Pauline Epistle",
+        "Major Prophet",
+        "Apocalyptic",
+        "Pentateuch"
+      ],
+      "correctIndex": 0,
+      "explanation": "Galatians is classified as pauline epistle literature within Scripture.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Medium",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-06",
+      "correctAnswer": "Pauline Epistle"
+    },
+    {
+      "prompt": "Which KJV reference is found in Galatians?",
+      "options": [
+        "Galatians 5:1",
+        "Romans 8:28",
+        "John 11:35",
+        "Psalm 23:1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Galatians 5:1 is a KJV verse from Galatians.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Medium",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-07",
+      "correctAnswer": "Galatians 5:1"
+    },
+    {
+      "prompt": "Which theme is especially connected with Galatians?",
+      "options": [
+        "Christian Freedom",
+        "Ancient trade routes",
+        "Astronomical calculations",
+        "Foreign conquest only"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Galatians includes christian freedom.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Hard",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-08",
+      "correctAnswer": "Christian Freedom"
+    },
+    {
+      "prompt": "Which statement about Galatians is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has no chapters",
+        "It has 6 chapters",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The book of Galatians contains 6 chapters.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Hard",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-09",
+      "correctAnswer": "It has 6 chapters"
+    },
+    {
+      "prompt": "Which book is Galatians?",
+      "options": [
+        "A modern commentary",
+        "An encyclopedia entry",
+        "A lost gospel",
+        "The book named in the question"
+      ],
+      "correctIndex": 3,
+      "explanation": "Galatians is the canonical book identified by this study set.",
+      "reference": "Galatians 5:1",
+      "difficulty": "Hard",
+      "category": "Christian Freedom",
+      "testament": "New Testament",
+      "id": "BQ-048-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}

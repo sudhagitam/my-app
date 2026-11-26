@@ -1,0 +1,176 @@
+{
+  "setId": 18,
+  "title": "Set 018",
+  "questions": [
+    {
+      "prompt": "How many chapters are in the book of Job?",
+      "options": [
+        "42",
+        "41",
+        "43",
+        "44"
+      ],
+      "correctIndex": 0,
+      "explanation": "The book of Job contains 42 chapters.",
+      "reference": "Job 1:21",
+      "difficulty": "Easy",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-01",
+      "correctAnswer": "42"
+    },
+    {
+      "prompt": "Which person or group is most closely associated with Job?",
+      "options": [
+        "Job",
+        "Peter",
+        "Paul",
+        "Solomon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Job is a principal figure or subject associated with Job.",
+      "reference": "Job 1:21",
+      "difficulty": "Easy",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-02",
+      "correctAnswer": "Job"
+    },
+    {
+      "prompt": "Which statement best summarizes the main focus of Job?",
+      "options": [
+        "Noah built an ark",
+        "A census was taken in Rome",
+        "A famine began in Egypt",
+        "Job remained faithful while wrestling with suffering"
+      ],
+      "correctIndex": 3,
+      "explanation": "A major focus of Job is job remained faithful while wrestling with suffering.",
+      "reference": "Job 1:21",
+      "difficulty": "Easy",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-03",
+      "correctAnswer": "Job remained faithful while wrestling with suffering"
+    },
+    {
+      "prompt": "Which place is especially associated with Job?",
+      "options": [
+        "Jerusalem",
+        "Uz",
+        "Egypt",
+        "Patmos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Uz is a significant setting or destination associated with Job.",
+      "reference": "Job 1:21",
+      "difficulty": "Medium",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-04",
+      "correctAnswer": "Uz"
+    },
+    {
+      "prompt": "To which testament does Job belong?",
+      "options": [
+        "New Testament",
+        "Apocrypha",
+        "Old Testament",
+        "Neither testament"
+      ],
+      "correctIndex": 2,
+      "explanation": "Job is in the Old Testament.",
+      "reference": "Job 1:21",
+      "difficulty": "Medium",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-05",
+      "correctAnswer": "Old Testament"
+    },
+    {
+      "prompt": "What type of biblical book is Job?",
+      "options": [
+        "Gospel",
+        "Wisdom",
+        "Major Prophet",
+        "Apocalyptic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Job is classified as wisdom literature within Scripture.",
+      "reference": "Job 1:21",
+      "difficulty": "Medium",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-06",
+      "correctAnswer": "Wisdom"
+    },
+    {
+      "prompt": "Which KJV reference is found in Job?",
+      "options": [
+        "Job 1:21",
+        "Romans 8:28",
+        "John 11:35",
+        "Psalm 23:1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Job 1:21 is a KJV verse from Job.",
+      "reference": "Job 1:21",
+      "difficulty": "Medium",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-07",
+      "correctAnswer": "Job 1:21"
+    },
+    {
+      "prompt": "Which theme is especially connected with Job?",
+      "options": [
+        "Wisdom and Suffering",
+        "Roman military life",
+        "Astronomical calculations",
+        "Ancient trade routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The central theme of Job includes wisdom and suffering.",
+      "reference": "Job 1:21",
+      "difficulty": "Hard",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-08",
+      "correctAnswer": "Wisdom and Suffering"
+    },
+    {
+      "prompt": "Which statement about Job is accurate?",
+      "options": [
+        "It contains only one verse",
+        "It has 42 chapters",
+        "It has no chapters",
+        "It was written after Revelation"
+      ],
+      "correctIndex": 1,
+      "explanation": "The book of Job contains 42 chapters.",
+      "reference": "Job 1:21",
+      "difficulty": "Hard",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-09",
+      "correctAnswer": "It has 42 chapters"
+    },
+    {
+      "prompt": "Which book is Job?",
+      "options": [
+        "A modern commentary",
+        "The book named in the question",
+        "An encyclopedia entry",
+        "A lost gospel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Job is the canonical book identified by this study set.",
+      "reference": "Job 1:21",
+      "difficulty": "Hard",
+      "category": "Wisdom and Suffering",
+      "testament": "Old Testament",
+      "id": "BQ-018-10",
+      "correctAnswer": "The book named in the question"
+    }
+  ]
+}
